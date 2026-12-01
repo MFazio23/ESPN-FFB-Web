@@ -212,6 +212,14 @@
                 "intValue": false
             },
             {
+                "value": 2327.94,
+                "recordHolders": {
+                    "1": 2327.94
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
                 "value": 2302.82,
                 "recordHolders": {
                     "15": 2302.82
@@ -257,14 +265,6 @@
                     "13": 2268.94
                 },
                 "season": 2020,
-                "intValue": false
-            },
-            {
-                "value": 2234.3,
-                "recordHolders": {
-                    "1": 2234.3
-                },
-                "season": 2024,
                 "intValue": false
             }
         ],
@@ -3723,6 +3723,14 @@
                 "intValue": false
             },
             {
+                "value": 2327.94,
+                "recordHolders": {
+                    "1": 2327.94
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
                 "value": 2302.82,
                 "recordHolders": {
                     "15": 2302.82
@@ -3768,14 +3776,6 @@
                     "13": 2268.94
                 },
                 "season": 2020,
-                "intValue": false
-            },
-            {
-                "value": 2234.3,
-                "recordHolders": {
-                    "1": 2234.3
-                },
-                "season": 2024,
                 "intValue": false
             }
         ],
@@ -7274,19 +7274,19 @@
                 "intValue": false
             },
             {
+                "value": 2506.42,
+                "recordHolders": {
+                    "1": 2506.42
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
                 "value": 2498.9,
                 "recordHolders": {
                     "13": 2498.9
                 },
                 "season": 2020,
-                "intValue": false
-            },
-            {
-                "value": 2491.84,
-                "recordHolders": {
-                    "1": 2491.84
-                },
-                "season": 2021,
                 "intValue": false
             }
         ],
@@ -14251,8 +14251,170 @@
             }
         ],
         "mostPointsGameInPlayoffs": [],
-        "mostPointsSeason": [],
-        "mostPointsSeasonWithPlayoffs": [],
+        "mostPointsSeason": [
+            {
+                "value": 2506.42,
+                "recordHolders": {
+                    "1": 2506.42
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 2210.5,
+                "recordHolders": {
+                    "3": 2210.5
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 2098.88,
+                "recordHolders": {
+                    "9": 2098.88
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 2079.48,
+                "recordHolders": {
+                    "15": 2079.48
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 2065.9800000000005,
+                "recordHolders": {
+                    "17": 2065.9800000000005
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 2013.22,
+                "recordHolders": {
+                    "11": 2013.22
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 1950.5399999999997,
+                "recordHolders": {
+                    "10": 1950.5399999999997
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 1941.52,
+                "recordHolders": {
+                    "14": 1941.52
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 1927.7000000000003,
+                "recordHolders": {
+                    "13": 1927.7000000000003
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 1864.4,
+                "recordHolders": {
+                    "4": 1864.4
+                },
+                "season": 2026,
+                "intValue": false
+            }
+        ],
+        "mostPointsSeasonWithPlayoffs": [
+            {
+                "value": 2506.42,
+                "recordHolders": {
+                    "1": 2506.42
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 2210.5,
+                "recordHolders": {
+                    "3": 2210.5
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 2098.88,
+                "recordHolders": {
+                    "9": 2098.88
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 2079.48,
+                "recordHolders": {
+                    "15": 2079.48
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 2065.9800000000005,
+                "recordHolders": {
+                    "17": 2065.9800000000005
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 2013.22,
+                "recordHolders": {
+                    "11": 2013.22
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 1950.5399999999997,
+                "recordHolders": {
+                    "10": 1950.5399999999997
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 1941.52,
+                "recordHolders": {
+                    "14": 1941.52
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 1927.7000000000003,
+                "recordHolders": {
+                    "13": 1927.7000000000003
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
+                "value": 1864.4,
+                "recordHolders": {
+                    "4": 1864.4
+                },
+                "season": 2026,
+                "intValue": false
+            }
+        ],
         "mostPointsPerWeek": [
             {
                 "value": 208.86833333333334,
