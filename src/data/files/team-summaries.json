@@ -2,7 +2,7 @@
     {
         "id": "1",
         "name": "Am I Going Over??",
-        "wins": 178,
+        "wins": 179,
         "losses": 111,
         "championships": 2,
         "eras": [
@@ -35,7 +35,7 @@
     {
         "id": "3",
         "name": "Picked Last Squad",
-        "wins": 130,
+        "wins": 131,
         "losses": 159,
         "championships": 1,
         "eras": [
@@ -81,7 +81,7 @@
         "id": "4",
         "name": "Joe Buck Yourself",
         "wins": 125,
-        "losses": 164,
+        "losses": 165,
         "championships": 0,
         "eras": [
             {
@@ -113,7 +113,7 @@
     {
         "id": "5",
         "name": "Oh Saquon You See",
-        "wins": 153,
+        "wins": 154,
         "losses": 136,
         "championships": 3,
         "eras": [
@@ -147,7 +147,7 @@
         "id": "9",
         "name": "Flo'Rida Flock",
         "wins": 189,
-        "losses": 100,
+        "losses": 101,
         "championships": 5,
         "eras": [
             {
@@ -179,7 +179,7 @@
     {
         "id": "10",
         "name": "The Micah Parsons Project",
-        "wins": 159,
+        "wins": 160,
         "losses": 130,
         "championships": 2,
         "eras": [
@@ -207,7 +207,7 @@
         "id": "11",
         "name": "The Durango Kids",
         "wins": 149,
-        "losses": 140,
+        "losses": 141,
         "championships": 1,
         "eras": [
             {
@@ -240,7 +240,7 @@
         "id": "12",
         "name": "Tucker's Team",
         "wins": 121,
-        "losses": 168,
+        "losses": 169,
         "championships": 1,
         "eras": [
             {
@@ -254,7 +254,7 @@
     {
         "id": "13",
         "name": "Uncooked Box",
-        "wins": 168,
+        "wins": 169,
         "losses": 121,
         "championships": 1,
         "eras": [
@@ -276,7 +276,7 @@
         "id": "14",
         "name": "Waterboys Win Championships",
         "wins": 123,
-        "losses": 166,
+        "losses": 167,
         "championships": 0,
         "eras": [
             {
@@ -338,7 +338,7 @@
     {
         "id": "15",
         "name": "Ja’Marr Chase Bank",
-        "wins": 112,
+        "wins": 113,
         "losses": 177,
         "championships": 0,
         "eras": [
@@ -402,7 +402,7 @@
         "id": "17",
         "name": "Bye Week Dominators",
         "wins": 127,
-        "losses": 162,
+        "losses": 163,
         "championships": 1,
         "eras": [
             {

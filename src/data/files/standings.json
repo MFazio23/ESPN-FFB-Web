@@ -59,15 +59,15 @@
             "topSixRankings": 192
         },
         "losses": {
-            "standardScoring": 100
+            "standardScoring": 101
         },
         "pointsScored": {
-            "standardScoring": 43213.66000000001,
-            "topSixRankings": 43213.66000000001
+            "standardScoring": 43340.18000000001,
+            "topSixRankings": 43340.18000000001
         },
         "pointsAgainst": {
-            "standardScoring": 39377.63999999999,
-            "topSixRankings": 39377.63999999999
+            "standardScoring": 39516.13999999999,
+            "topSixRankings": 39516.13999999999
         },
         "championships": {
             "standardScoring": 5
@@ -227,19 +227,19 @@
             "topSixRankings": 18
         },
         "wins": {
-            "standardScoring": 130,
+            "standardScoring": 131,
             "topSixRankings": 105
         },
         "losses": {
             "standardScoring": 159
         },
         "pointsScored": {
-            "standardScoring": 37848.43999999999,
-            "topSixRankings": 37848.43999999999
+            "standardScoring": 37977.97999999999,
+            "topSixRankings": 37977.97999999999
         },
         "pointsAgainst": {
-            "standardScoring": 39474.960000000014,
-            "topSixRankings": 39474.960000000014
+            "standardScoring": 39575.040000000015,
+            "topSixRankings": 39575.040000000015
         },
         "championships": {
             "standardScoring": 1
@@ -403,15 +403,15 @@
             "topSixRankings": 131
         },
         "losses": {
-            "standardScoring": 168
+            "standardScoring": 169
         },
         "pointsScored": {
-            "standardScoring": 38288.12000000002,
-            "topSixRankings": 38288.12000000002
+            "standardScoring": 38415.56000000002,
+            "topSixRankings": 38415.56000000002
         },
         "pointsAgainst": {
-            "standardScoring": 40696.43999999997,
-            "topSixRankings": 40696.43999999997
+            "standardScoring": 40877.879999999976,
+            "topSixRankings": 40877.879999999976
         },
         "championships": {
             "standardScoring": 1
@@ -442,19 +442,19 @@
             "topSixRankings": 18
         },
         "wins": {
-            "standardScoring": 178,
-            "topSixRankings": 181
+            "standardScoring": 179,
+            "topSixRankings": 182
         },
         "losses": {
             "standardScoring": 111
         },
         "pointsScored": {
-            "standardScoring": 43345.91999999998,
-            "topSixRankings": 43345.91999999998
+            "standardScoring": 43482.91999999998,
+            "topSixRankings": 43482.91999999998
         },
         "pointsAgainst": {
-            "standardScoring": 40292.79999999999,
-            "topSixRankings": 40292.79999999999
+            "standardScoring": 40425.15999999999,
+            "topSixRankings": 40425.15999999999
         },
         "championships": {
             "standardScoring": 2
@@ -485,19 +485,19 @@
             "topSixRankings": 18
         },
         "wins": {
-            "standardScoring": 168,
-            "topSixRankings": 181
+            "standardScoring": 169,
+            "topSixRankings": 182
         },
         "losses": {
             "standardScoring": 121
         },
         "pointsScored": {
-            "standardScoring": 42608.48,
-            "topSixRankings": 42608.48
+            "standardScoring": 42789.920000000006,
+            "topSixRankings": 42789.920000000006
         },
         "pointsAgainst": {
-            "standardScoring": 39789.45999999999,
-            "topSixRankings": 39789.45999999999
+            "standardScoring": 39916.899999999994,
+            "topSixRankings": 39916.899999999994
         },
         "championships": {
             "standardScoring": 1
@@ -528,19 +528,19 @@
             "topSixRankings": 18
         },
         "wins": {
-            "standardScoring": 153,
+            "standardScoring": 154,
             "topSixRankings": 159
         },
         "losses": {
             "standardScoring": 136
         },
         "pointsScored": {
-            "standardScoring": 41773.82000000001,
-            "topSixRankings": 41773.82000000001
+            "standardScoring": 41890.98000000001,
+            "topSixRankings": 41890.98000000001
         },
         "pointsAgainst": {
-            "standardScoring": 40707.899999999994,
-            "topSixRankings": 40707.899999999994
+            "standardScoring": 40819.23999999999,
+            "topSixRankings": 40819.23999999999
         },
         "championships": {
             "standardScoring": 3
@@ -614,19 +614,19 @@
             "topSixRankings": 17
         },
         "wins": {
-            "standardScoring": 153,
-            "topSixRankings": 149
+            "standardScoring": 154,
+            "topSixRankings": 150
         },
         "losses": {
             "standardScoring": 120
         },
         "pointsScored": {
-            "standardScoring": 39139.5,
-            "topSixRankings": 39139.5
+            "standardScoring": 39314.32,
+            "topSixRankings": 39314.32
         },
         "pointsAgainst": {
-            "standardScoring": 37974.06,
-            "topSixRankings": 37974.06
+            "standardScoring": 38148.619999999995,
+            "topSixRankings": 38148.619999999995
         },
         "championships": {
             "standardScoring": 2
@@ -787,18 +787,18 @@
         },
         "wins": {
             "standardScoring": 82,
-            "topSixRankings": 82
+            "topSixRankings": 83
         },
         "losses": {
-            "standardScoring": 79
+            "standardScoring": 80
         },
         "pointsScored": {
-            "standardScoring": 23741.75999999999,
-            "topSixRankings": 23741.75999999999
+            "standardScoring": 23874.11999999999,
+            "topSixRankings": 23874.11999999999
         },
         "pointsAgainst": {
-            "standardScoring": 23242.00000000001,
-            "topSixRankings": 23242.00000000001
+            "standardScoring": 23379.00000000001,
+            "topSixRankings": 23379.00000000001
         },
         "championships": {
             "standardScoring": 1
@@ -833,15 +833,15 @@
             "topSixRankings": 52
         },
         "losses": {
-            "standardScoring": 87
+            "standardScoring": 88
         },
         "pointsScored": {
-            "standardScoring": 20019.640000000003,
-            "topSixRankings": 20019.640000000003
+            "standardScoring": 20130.980000000003,
+            "topSixRankings": 20130.980000000003
         },
         "pointsAgainst": {
-            "standardScoring": 21266.019999999997,
-            "topSixRankings": 21266.019999999997
+            "standardScoring": 21383.179999999997,
+            "topSixRankings": 21383.179999999997
         },
         "championships": {
             "standardScoring": 0
@@ -915,19 +915,19 @@
             "topSixRankings": 8
         },
         "wins": {
-            "standardScoring": 59,
-            "topSixRankings": 67
+            "standardScoring": 60,
+            "topSixRankings": 68
         },
         "losses": {
             "standardScoring": 70
         },
         "pointsScored": {
-            "standardScoring": 18896.64,
-            "topSixRankings": 18896.64
+            "standardScoring": 19035.14,
+            "topSixRankings": 19035.14
         },
         "pointsAgainst": {
-            "standardScoring": 18997.14,
-            "topSixRankings": 18997.14
+            "standardScoring": 19123.66,
+            "topSixRankings": 19123.66
         },
         "championships": {
             "standardScoring": 0
@@ -959,18 +959,18 @@
         },
         "wins": {
             "standardScoring": 34,
-            "topSixRankings": 30
+            "topSixRankings": 31
         },
         "losses": {
-            "standardScoring": 29
+            "standardScoring": 30
         },
         "pointsScored": {
-            "standardScoring": 9398.819999999998,
-            "topSixRankings": 9398.819999999998
+            "standardScoring": 9573.379999999997,
+            "topSixRankings": 9573.379999999997
         },
         "pointsAgainst": {
-            "standardScoring": 9231.140000000003,
-            "topSixRankings": 9231.140000000003
+            "standardScoring": 9405.960000000003,
+            "topSixRankings": 9405.960000000003
         },
         "championships": {
             "standardScoring": 0
@@ -1048,15 +1048,15 @@
             "topSixRankings": 12
         },
         "losses": {
-            "standardScoring": 16
+            "standardScoring": 17
         },
         "pointsScored": {
-            "standardScoring": 4185.74,
-            "topSixRankings": 4185.74
+            "standardScoring": 4285.82,
+            "topSixRankings": 4285.82
         },
         "pointsAgainst": {
-            "standardScoring": 4319.86,
-            "topSixRankings": 4319.86
+            "standardScoring": 4449.4,
+            "topSixRankings": 4449.4
         },
         "championships": {
             "standardScoring": 0

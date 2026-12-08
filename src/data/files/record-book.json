@@ -1,6 +1,6 @@
 {
     "latestYear": 2026,
-    "latestWeek": 12,
+    "latestWeek": 13,
     "standard": {
         "mostPointsGame": [
             {
@@ -188,6 +188,14 @@
         ],
         "mostPointsSeason": [
             {
+                "value": 2464.94,
+                "recordHolders": {
+                    "1": 2464.94
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
                 "value": 2399.26,
                 "recordHolders": {
                     "10": 2399.26
@@ -209,14 +217,6 @@
                     "13": 2330.12
                 },
                 "season": 2021,
-                "intValue": false
-            },
-            {
-                "value": 2327.94,
-                "recordHolders": {
-                    "1": 2327.94
-                },
-                "season": 2026,
                 "intValue": false
             },
             {
@@ -1394,6 +1394,16 @@
                 "intValue": false
             },
             {
+                "value": 0.2599999999999909,
+                "recordHolders": {
+                    "10": 174.82,
+                    "11": 174.56
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
+            {
                 "value": 0.28000000000000114,
                 "recordHolders": {
                     "4": 151.82,
@@ -1421,16 +1431,6 @@
                 },
                 "season": 2019,
                 "week": 7,
-                "intValue": false
-            },
-            {
-                "value": 0.4000000000000057,
-                "recordHolders": {
-                    "9": 180.72,
-                    "3": 180.32
-                },
-                "season": 2023,
-                "week": 3,
                 "intValue": false
             }
         ],
@@ -3699,6 +3699,14 @@
         ],
         "mostPointsSeason": [
             {
+                "value": 2464.94,
+                "recordHolders": {
+                    "1": 2464.94
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
                 "value": 2399.26,
                 "recordHolders": {
                     "10": 2399.26
@@ -3720,14 +3728,6 @@
                     "13": 2330.12
                 },
                 "season": 2021,
-                "intValue": false
-            },
-            {
-                "value": 2327.94,
-                "recordHolders": {
-                    "1": 2327.94
-                },
-                "season": 2026,
                 "intValue": false
             },
             {
@@ -4885,6 +4885,16 @@
                 "intValue": false
             },
             {
+                "value": 0.2599999999999909,
+                "recordHolders": {
+                    "10": 174.82,
+                    "11": 174.56
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
+            {
                 "value": 0.28000000000000114,
                 "recordHolders": {
                     "4": 151.82,
@@ -4932,16 +4942,6 @@
                 },
                 "season": 2024,
                 "week": 17,
-                "intValue": false
-            },
-            {
-                "value": 0.5200000000000102,
-                "recordHolders": {
-                    "14": 162.12,
-                    "13": 161.6
-                },
-                "season": 2019,
-                "week": 3,
                 "intValue": false
             }
         ],
@@ -6028,13 +6028,13 @@
                 "intValue": true
             },
             {
-                "value": 6.0,
+                "value": 7.0,
                 "recordHolders": {
-                    "9": 6.0
+                    "14": 7.0
                 },
-                "season": 2019,
-                "week": 8,
-                "endSeason": 2019,
+                "season": 2026,
+                "week": 7,
+                "endSeason": 2026,
                 "endWeek": 13,
                 "intValue": true
             }
@@ -7218,6 +7218,14 @@
                 "intValue": false
             },
             {
+                "value": 2673.26,
+                "recordHolders": {
+                    "1": 2673.26
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
                 "value": 2641.1799999999994,
                 "recordHolders": {
                     "15": 2641.1799999999994
@@ -7271,14 +7279,6 @@
                     "11": 2520.2200000000003
                 },
                 "season": 2023,
-                "intValue": false
-            },
-            {
-                "value": 2506.42,
-                "recordHolders": {
-                    "1": 2506.42
-                },
-                "season": 2026,
                 "intValue": false
             },
             {
@@ -10025,14 +10025,6 @@
         ],
         "highestPointsPlayedPctInSeason": [
             {
-                "value": 93.89202997687568,
-                "recordHolders": {
-                    "5": 93.89202997687568
-                },
-                "season": 2026,
-                "intValue": false
-            },
-            {
                 "value": 93.81134526558888,
                 "recordHolders": {
                     "5": 93.81134526558888
@@ -10065,25 +10057,17 @@
                 "intValue": false
             },
             {
-                "value": 92.87908650585297,
+                "value": 93.06145956174751,
                 "recordHolders": {
-                    "1": 92.87908650585297
+                    "11": 93.06145956174751
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.637727141621,
+                "value": 92.72413984770164,
                 "recordHolders": {
-                    "14": 92.637727141621
-                },
-                "season": 2026,
-                "intValue": false
-            },
-            {
-                "value": 92.45984045459514,
-                "recordHolders": {
-                    "11": 92.45984045459514
+                    "5": 92.72413984770164
                 },
                 "season": 2026,
                 "intValue": false
@@ -10097,11 +10081,27 @@
                 "intValue": false
             },
             {
+                "value": 92.32482372963773,
+                "recordHolders": {
+                    "14": 92.32482372963773
+                },
+                "season": 2026,
+                "intValue": false
+            },
+            {
                 "value": 92.25500526870387,
                 "recordHolders": {
                     "3": 92.25500526870387
                 },
                 "season": 2021,
+                "intValue": false
+            },
+            {
+                "value": 92.20726753102953,
+                "recordHolders": {
+                    "1": 92.20726753102953
+                },
+                "season": 2026,
                 "intValue": false
             }
         ],
@@ -10377,9 +10377,9 @@
                 "intValue": false
             },
             {
-                "value": 81.4588907532538,
+                "value": 82.6207275339051,
                 "recordHolders": {
-                    "12": 81.4588907532538
+                    "12": 82.6207275339051
                 },
                 "season": 2026,
                 "intValue": false
@@ -11268,81 +11268,81 @@
         "mostPointsGameInPlayoffs": [],
         "mostPointsSeason": [
             {
-                "value": 2327.94,
+                "value": 2464.94,
                 "recordHolders": {
-                    "1": 2327.94
+                    "1": 2464.94
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1963.6399999999999,
+                "value": 2093.18,
                 "recordHolders": {
-                    "3": 1963.6399999999999
+                    "3": 2093.18
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1891.42,
+                "value": 2035.98,
                 "recordHolders": {
-                    "15": 1891.42
+                    "11": 2035.98
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1880.6,
+                "value": 2029.92,
                 "recordHolders": {
-                    "9": 1880.6
+                    "15": 2029.92
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1861.42,
+                "value": 2007.12,
                 "recordHolders": {
-                    "11": 1861.42
+                    "9": 2007.12
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1829.06,
+                "value": 1961.42,
                 "recordHolders": {
-                    "17": 1829.06
+                    "17": 1961.42
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1798.58,
+                "value": 1898.6599999999999,
                 "recordHolders": {
-                    "14": 1798.58
+                    "14": 1898.6599999999999
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1674.0800000000002,
+                "value": 1837.86,
                 "recordHolders": {
-                    "4": 1674.0800000000002
+                    "10": 1837.86
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1663.04,
+                "value": 1813.86,
                 "recordHolders": {
-                    "10": 1663.04
+                    "13": 1813.86
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1632.4199999999998,
+                "value": 1785.42,
                 "recordHolders": {
-                    "13": 1632.4199999999998
+                    "4": 1785.42
                 },
                 "season": 2026,
                 "intValue": false
@@ -11350,81 +11350,81 @@
         ],
         "mostPointsSeasonWithPlayoffs": [
             {
-                "value": 2327.94,
+                "value": 2464.94,
                 "recordHolders": {
-                    "1": 2327.94
+                    "1": 2464.94
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1963.6399999999999,
+                "value": 2093.18,
                 "recordHolders": {
-                    "3": 1963.6399999999999
+                    "3": 2093.18
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1891.42,
+                "value": 2035.98,
                 "recordHolders": {
-                    "15": 1891.42
+                    "11": 2035.98
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1880.6,
+                "value": 2029.92,
                 "recordHolders": {
-                    "9": 1880.6
+                    "15": 2029.92
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1861.42,
+                "value": 2007.12,
                 "recordHolders": {
-                    "11": 1861.42
+                    "9": 2007.12
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1829.06,
+                "value": 1961.42,
                 "recordHolders": {
-                    "17": 1829.06
+                    "17": 1961.42
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1798.58,
+                "value": 1898.6599999999999,
                 "recordHolders": {
-                    "14": 1798.58
+                    "14": 1898.6599999999999
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1674.0800000000002,
+                "value": 1837.86,
                 "recordHolders": {
-                    "4": 1674.0800000000002
+                    "10": 1837.86
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1663.04,
+                "value": 1813.86,
                 "recordHolders": {
-                    "10": 1663.04
+                    "13": 1813.86
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1632.4199999999998,
+                "value": 1785.42,
                 "recordHolders": {
-                    "13": 1632.4199999999998
+                    "4": 1785.42
                 },
                 "season": 2026,
                 "intValue": false
@@ -11432,81 +11432,81 @@
         ],
         "mostPointsPerWeek": [
             {
-                "value": 193.995,
+                "value": 189.61076923076922,
                 "recordHolders": {
-                    "1": 193.995
+                    "1": 189.61076923076922
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 163.63666666666666,
+                "value": 161.01384615384615,
                 "recordHolders": {
-                    "3": 163.63666666666666
+                    "3": 161.01384615384615
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 157.61833333333334,
+                "value": 156.61384615384617,
                 "recordHolders": {
-                    "15": 157.61833333333334
+                    "11": 156.61384615384617
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 156.71666666666667,
+                "value": 156.14769230769232,
                 "recordHolders": {
-                    "9": 156.71666666666667
+                    "15": 156.14769230769232
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.11833333333334,
+                "value": 154.39384615384614,
                 "recordHolders": {
-                    "11": 155.11833333333334
+                    "9": 154.39384615384614
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 152.42166666666665,
+                "value": 150.87846153846155,
                 "recordHolders": {
-                    "17": 152.42166666666665
+                    "17": 150.87846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 149.88166666666666,
+                "value": 146.05076923076922,
                 "recordHolders": {
-                    "14": 149.88166666666666
+                    "14": 146.05076923076922
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 139.5066666666667,
+                "value": 141.37384615384616,
                 "recordHolders": {
-                    "4": 139.5066666666667
+                    "10": 141.37384615384616
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 138.58666666666667,
+                "value": 139.5276923076923,
                 "recordHolders": {
-                    "10": 138.58666666666667
+                    "13": 139.5276923076923
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 136.035,
+                "value": 137.34,
                 "recordHolders": {
-                    "13": 136.035
+                    "4": 137.34
                 },
                 "season": 2026,
                 "intValue": false
@@ -11514,81 +11514,81 @@
         ],
         "mostPointsPerWeekWithPlayoffs": [
             {
-                "value": 193.995,
+                "value": 189.61076923076922,
                 "recordHolders": {
-                    "1": 193.995
+                    "1": 189.61076923076922
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 163.63666666666666,
+                "value": 161.01384615384615,
                 "recordHolders": {
-                    "3": 163.63666666666666
+                    "3": 161.01384615384615
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 157.61833333333334,
+                "value": 156.61384615384617,
                 "recordHolders": {
-                    "15": 157.61833333333334
+                    "11": 156.61384615384617
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 156.71666666666667,
+                "value": 156.14769230769232,
                 "recordHolders": {
-                    "9": 156.71666666666667
+                    "15": 156.14769230769232
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.11833333333334,
+                "value": 154.39384615384614,
                 "recordHolders": {
-                    "11": 155.11833333333334
+                    "9": 154.39384615384614
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 152.42166666666665,
+                "value": 150.87846153846155,
                 "recordHolders": {
-                    "17": 152.42166666666665
+                    "17": 150.87846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 149.88166666666666,
+                "value": 146.05076923076922,
                 "recordHolders": {
-                    "14": 149.88166666666666
+                    "14": 146.05076923076922
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 139.5066666666667,
+                "value": 141.37384615384616,
                 "recordHolders": {
-                    "4": 139.5066666666667
+                    "10": 141.37384615384616
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 138.58666666666667,
+                "value": 139.5276923076923,
                 "recordHolders": {
-                    "10": 138.58666666666667
+                    "13": 139.5276923076923
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 136.035,
+                "value": 137.34,
                 "recordHolders": {
-                    "13": 136.035
+                    "4": 137.34
                 },
                 "season": 2026,
                 "intValue": false
@@ -11717,6 +11717,15 @@
                 "intValue": false
             },
             {
+                "value": 100.08,
+                "recordHolders": {
+                    "14": 100.08
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
+            {
                 "value": 101.4,
                 "recordHolders": {
                     "13": 101.4
@@ -11778,95 +11787,86 @@
                 "season": 2026,
                 "week": 8,
                 "intValue": false
-            },
-            {
-                "value": 112.82,
-                "recordHolders": {
-                    "17": 112.82
-                },
-                "season": 2026,
-                "week": 12,
-                "intValue": false
             }
         ],
         "fewestPointsGameInPlayoffs": [],
         "fewestPointsSeason": [
             {
-                "value": 1437.0,
+                "value": 1564.44,
                 "recordHolders": {
-                    "12": 1437.0
+                    "12": 1564.44
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1551.0400000000002,
+                "value": 1668.2000000000003,
                 "recordHolders": {
-                    "5": 1551.0400000000002
+                    "5": 1668.2000000000003
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1632.4199999999998,
+                "value": 1785.42,
                 "recordHolders": {
-                    "13": 1632.4199999999998
+                    "4": 1785.42
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1663.04,
+                "value": 1813.86,
                 "recordHolders": {
-                    "10": 1663.04
+                    "13": 1813.86
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1674.0800000000002,
+                "value": 1837.86,
                 "recordHolders": {
-                    "4": 1674.0800000000002
+                    "10": 1837.86
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1798.58,
+                "value": 1898.6599999999999,
                 "recordHolders": {
-                    "14": 1798.58
+                    "14": 1898.6599999999999
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1829.06,
+                "value": 1961.42,
                 "recordHolders": {
-                    "17": 1829.06
+                    "17": 1961.42
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1861.42,
+                "value": 2007.12,
                 "recordHolders": {
-                    "11": 1861.42
+                    "9": 2007.12
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1880.6,
+                "value": 2029.92,
                 "recordHolders": {
-                    "9": 1880.6
+                    "15": 2029.92
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1891.42,
+                "value": 2035.98,
                 "recordHolders": {
-                    "15": 1891.42
+                    "11": 2035.98
                 },
                 "season": 2026,
                 "intValue": false
@@ -11875,81 +11875,81 @@
         "fewestPointsSeasonWithPlayoffs": [],
         "fewestPointsPerWeek": [
             {
-                "value": 119.75,
+                "value": 120.34153846153846,
                 "recordHolders": {
-                    "12": 119.75
+                    "12": 120.34153846153846
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 129.25333333333336,
+                "value": 128.32307692307694,
                 "recordHolders": {
-                    "5": 129.25333333333336
+                    "5": 128.32307692307694
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 136.035,
+                "value": 137.34,
                 "recordHolders": {
-                    "13": 136.035
+                    "4": 137.34
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 138.58666666666667,
+                "value": 139.5276923076923,
                 "recordHolders": {
-                    "10": 138.58666666666667
+                    "13": 139.5276923076923
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 139.5066666666667,
+                "value": 141.37384615384616,
                 "recordHolders": {
-                    "4": 139.5066666666667
+                    "10": 141.37384615384616
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 149.88166666666666,
+                "value": 146.05076923076922,
                 "recordHolders": {
-                    "14": 149.88166666666666
+                    "14": 146.05076923076922
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 152.42166666666665,
+                "value": 150.87846153846155,
                 "recordHolders": {
-                    "17": 152.42166666666665
+                    "17": 150.87846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.11833333333334,
+                "value": 154.39384615384614,
                 "recordHolders": {
-                    "11": 155.11833333333334
+                    "9": 154.39384615384614
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 156.71666666666667,
+                "value": 156.14769230769232,
                 "recordHolders": {
-                    "9": 156.71666666666667
+                    "15": 156.14769230769232
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 157.61833333333334,
+                "value": 156.61384615384617,
                 "recordHolders": {
-                    "15": 157.61833333333334
+                    "11": 156.61384615384617
                 },
                 "season": 2026,
                 "intValue": false
@@ -11957,81 +11957,81 @@
         ],
         "fewestPointsPerWeekWithPlayoffs": [
             {
-                "value": 119.75,
+                "value": 120.34153846153846,
                 "recordHolders": {
-                    "12": 119.75
+                    "12": 120.34153846153846
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 129.25333333333336,
+                "value": 128.32307692307694,
                 "recordHolders": {
-                    "5": 129.25333333333336
+                    "5": 128.32307692307694
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 136.035,
+                "value": 137.34,
                 "recordHolders": {
-                    "13": 136.035
+                    "4": 137.34
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 138.58666666666667,
+                "value": 139.5276923076923,
                 "recordHolders": {
-                    "10": 138.58666666666667
+                    "13": 139.5276923076923
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 139.5066666666667,
+                "value": 141.37384615384616,
                 "recordHolders": {
-                    "4": 139.5066666666667
+                    "10": 141.37384615384616
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 149.88166666666666,
+                "value": 146.05076923076922,
                 "recordHolders": {
-                    "14": 149.88166666666666
+                    "14": 146.05076923076922
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 152.42166666666665,
+                "value": 150.87846153846155,
                 "recordHolders": {
-                    "17": 152.42166666666665
+                    "17": 150.87846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.11833333333334,
+                "value": 154.39384615384614,
                 "recordHolders": {
-                    "11": 155.11833333333334
+                    "9": 154.39384615384614
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 156.71666666666667,
+                "value": 156.14769230769232,
                 "recordHolders": {
-                    "9": 156.71666666666667
+                    "15": 156.14769230769232
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 157.61833333333334,
+                "value": 156.61384615384617,
                 "recordHolders": {
-                    "15": 157.61833333333334
+                    "11": 156.61384615384617
                 },
                 "season": 2026,
                 "intValue": false
@@ -12056,6 +12056,16 @@
                 },
                 "season": 2026,
                 "week": 2,
+                "intValue": false
+            },
+            {
+                "value": 229.62,
+                "recordHolders": {
+                    "3": 129.54,
+                    "14": 100.08
+                },
+                "season": 2026,
+                "week": 13,
                 "intValue": false
             },
             {
@@ -12127,19 +12137,19 @@
                 "season": 2026,
                 "week": 3,
                 "intValue": false
-            },
-            {
-                "value": 263.56,
-                "recordHolders": {
-                    "1": 162.16,
-                    "13": 101.4
-                },
-                "season": 2026,
-                "week": 2,
-                "intValue": false
             }
         ],
         "smallestMarginOfVictory": [
+            {
+                "value": 0.2599999999999909,
+                "recordHolders": {
+                    "10": 174.82,
+                    "11": 174.56
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
             {
                 "value": 0.9000000000000057,
                 "recordHolders": {
@@ -12191,6 +12201,26 @@
                 "intValue": false
             },
             {
+                "value": 4.639999999999986,
+                "recordHolders": {
+                    "1": 137.0,
+                    "17": 132.36
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
+            {
+                "value": 5.819999999999993,
+                "recordHolders": {
+                    "5": 117.16,
+                    "4": 111.34
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
+            {
                 "value": 6.559999999999988,
                 "recordHolders": {
                     "10": 114.74,
@@ -12208,36 +12238,6 @@
                 },
                 "season": 2026,
                 "week": 6,
-                "intValue": false
-            },
-            {
-                "value": 7.5,
-                "recordHolders": {
-                    "9": 145.74,
-                    "4": 138.24
-                },
-                "season": 2026,
-                "week": 5,
-                "intValue": false
-            },
-            {
-                "value": 7.720000000000027,
-                "recordHolders": {
-                    "10": 148.36,
-                    "14": 140.64
-                },
-                "season": 2026,
-                "week": 9,
-                "intValue": false
-            },
-            {
-                "value": 8.180000000000007,
-                "recordHolders": {
-                    "3": 154.6,
-                    "14": 146.42
-                },
-                "season": 2026,
-                "week": 3,
                 "intValue": false
             }
         ],
@@ -12347,81 +12347,81 @@
         "mostPointsAllowedWithPlayoffs": [],
         "mostPointsAllowedPerWeek": [
             {
-                "value": 163.01166666666668,
+                "value": 160.4369230769231,
                 "recordHolders": {
-                    "14": 163.01166666666668
+                    "14": 160.4369230769231
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 162.43833333333333,
+                "value": 160.12461538461537,
                 "recordHolders": {
-                    "1": 162.43833333333333
+                    "1": 160.12461538461537
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.9,
+                "value": 157.86461538461538,
                 "recordHolders": {
-                    "12": 155.9
+                    "12": 157.86461538461538
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 153.905,
+                "value": 152.60461538461539,
                 "recordHolders": {
-                    "17": 153.905
+                    "17": 152.60461538461539
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 150.61999999999998,
+                "value": 152.46153846153845,
                 "recordHolders": {
-                    "10": 150.61999999999998
+                    "10": 152.46153846153845
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 150.59333333333333,
+                "value": 148.43538461538458,
                 "recordHolders": {
-                    "4": 150.59333333333333
+                    "11": 148.43538461538458
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 149.04,
+                "value": 148.02153846153846,
                 "recordHolders": {
-                    "13": 149.04
+                    "4": 148.02153846153846
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 146.23666666666665,
+                "value": 147.37846153846155,
                 "recordHolders": {
-                    "11": 146.23666666666665
+                    "13": 147.37846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 143.16666666666669,
+                "value": 141.41384615384615,
                 "recordHolders": {
-                    "5": 143.16666666666669
+                    "9": 141.41384615384615
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 141.65666666666667,
+                "value": 140.71846153846155,
                 "recordHolders": {
-                    "9": 141.65666666666667
+                    "5": 140.71846153846155
                 },
                 "season": 2026,
                 "intValue": false
@@ -12429,81 +12429,81 @@
         ],
         "mostPointsAllowedPerWeekWithPlayoffs": [
             {
-                "value": 163.01166666666668,
+                "value": 160.4369230769231,
                 "recordHolders": {
-                    "14": 163.01166666666668
+                    "14": 160.4369230769231
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 162.43833333333333,
+                "value": 160.12461538461537,
                 "recordHolders": {
-                    "1": 162.43833333333333
+                    "1": 160.12461538461537
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.9,
+                "value": 157.86461538461538,
                 "recordHolders": {
-                    "12": 155.9
+                    "12": 157.86461538461538
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 153.905,
+                "value": 152.60461538461539,
                 "recordHolders": {
-                    "17": 153.905
+                    "17": 152.60461538461539
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 150.61999999999998,
+                "value": 152.46153846153845,
                 "recordHolders": {
-                    "10": 150.61999999999998
+                    "10": 152.46153846153845
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 150.59333333333333,
+                "value": 148.43538461538458,
                 "recordHolders": {
-                    "4": 150.59333333333333
+                    "11": 148.43538461538458
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 149.04,
+                "value": 148.02153846153846,
                 "recordHolders": {
-                    "13": 149.04
+                    "4": 148.02153846153846
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 146.23666666666665,
+                "value": 147.37846153846155,
                 "recordHolders": {
-                    "11": 146.23666666666665
+                    "13": 147.37846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 143.16666666666669,
+                "value": 141.41384615384615,
                 "recordHolders": {
-                    "5": 143.16666666666669
+                    "9": 141.41384615384615
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 141.65666666666667,
+                "value": 140.71846153846155,
                 "recordHolders": {
-                    "9": 141.65666666666667
+                    "5": 140.71846153846155
                 },
                 "season": 2026,
                 "intValue": false
@@ -12511,81 +12511,81 @@
         ],
         "fewestPointsAllowed": [
             {
-                "value": 1627.18,
+                "value": 1753.7,
                 "recordHolders": {
-                    "15": 1627.18
+                    "15": 1753.7
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1684.2400000000002,
+                "value": 1784.3200000000002,
                 "recordHolders": {
-                    "3": 1684.2400000000002
+                    "3": 1784.3200000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1699.88,
+                "value": 1829.3400000000001,
                 "recordHolders": {
-                    "9": 1699.88
+                    "5": 1829.3400000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1718.0000000000002,
+                "value": 1838.38,
                 "recordHolders": {
-                    "5": 1718.0000000000002
+                    "9": 1838.38
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1754.8399999999997,
+                "value": 1915.92,
                 "recordHolders": {
-                    "11": 1754.8399999999997
+                    "13": 1915.92
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1788.48,
+                "value": 1924.28,
                 "recordHolders": {
-                    "13": 1788.48
+                    "4": 1924.28
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1807.12,
+                "value": 1929.6599999999996,
                 "recordHolders": {
-                    "4": 1807.12
+                    "11": 1929.6599999999996
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1807.4399999999998,
+                "value": 1981.9999999999998,
                 "recordHolders": {
-                    "10": 1807.4399999999998
+                    "10": 1981.9999999999998
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1846.8600000000001,
+                "value": 1983.8600000000001,
                 "recordHolders": {
-                    "17": 1846.8600000000001
+                    "17": 1983.8600000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1870.8,
+                "value": 2052.24,
                 "recordHolders": {
-                    "12": 1870.8
+                    "12": 2052.24
                 },
                 "season": 2026,
                 "intValue": false
@@ -12593,81 +12593,81 @@
         ],
         "fewestPointsAllowedWithPlayoffs": [
             {
-                "value": 1627.18,
+                "value": 1753.7,
                 "recordHolders": {
-                    "15": 1627.18
+                    "15": 1753.7
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1684.2400000000002,
+                "value": 1784.3200000000002,
                 "recordHolders": {
-                    "3": 1684.2400000000002
+                    "3": 1784.3200000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1699.88,
+                "value": 1829.3400000000001,
                 "recordHolders": {
-                    "9": 1699.88
+                    "5": 1829.3400000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1718.0000000000002,
+                "value": 1838.38,
                 "recordHolders": {
-                    "5": 1718.0000000000002
+                    "9": 1838.38
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1754.8399999999997,
+                "value": 1915.92,
                 "recordHolders": {
-                    "11": 1754.8399999999997
+                    "13": 1915.92
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1788.48,
+                "value": 1924.28,
                 "recordHolders": {
-                    "13": 1788.48
+                    "4": 1924.28
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1807.12,
+                "value": 1929.6599999999996,
                 "recordHolders": {
-                    "4": 1807.12
+                    "11": 1929.6599999999996
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1807.4399999999998,
+                "value": 1981.9999999999998,
                 "recordHolders": {
-                    "10": 1807.4399999999998
+                    "10": 1981.9999999999998
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1846.8600000000001,
+                "value": 1983.8600000000001,
                 "recordHolders": {
-                    "17": 1846.8600000000001
+                    "17": 1983.8600000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1870.8,
+                "value": 2052.24,
                 "recordHolders": {
-                    "12": 1870.8
+                    "12": 2052.24
                 },
                 "season": 2026,
                 "intValue": false
@@ -12675,81 +12675,81 @@
         ],
         "fewestPointsAllowedPerWeek": [
             {
-                "value": 135.59833333333333,
+                "value": 134.9,
                 "recordHolders": {
-                    "15": 135.59833333333333
+                    "15": 134.9
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 140.35333333333335,
+                "value": 137.25538461538463,
                 "recordHolders": {
-                    "3": 140.35333333333335
+                    "3": 137.25538461538463
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 141.65666666666667,
+                "value": 140.71846153846155,
                 "recordHolders": {
-                    "9": 141.65666666666667
+                    "5": 140.71846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 143.16666666666669,
+                "value": 141.41384615384615,
                 "recordHolders": {
-                    "5": 143.16666666666669
+                    "9": 141.41384615384615
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 146.23666666666665,
+                "value": 147.37846153846155,
                 "recordHolders": {
-                    "11": 146.23666666666665
+                    "13": 147.37846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 149.04,
+                "value": 148.02153846153846,
                 "recordHolders": {
-                    "13": 149.04
+                    "4": 148.02153846153846
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 150.59333333333333,
+                "value": 148.43538461538458,
                 "recordHolders": {
-                    "4": 150.59333333333333
+                    "11": 148.43538461538458
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 150.61999999999998,
+                "value": 152.46153846153845,
                 "recordHolders": {
-                    "10": 150.61999999999998
+                    "10": 152.46153846153845
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 153.905,
+                "value": 152.60461538461539,
                 "recordHolders": {
-                    "17": 153.905
+                    "17": 152.60461538461539
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.9,
+                "value": 157.86461538461538,
                 "recordHolders": {
-                    "12": 155.9
+                    "12": 157.86461538461538
                 },
                 "season": 2026,
                 "intValue": false
@@ -12757,81 +12757,81 @@
         ],
         "fewestPointsAllowedPerWeekWithPlayoffs": [
             {
-                "value": 135.59833333333333,
+                "value": 134.9,
                 "recordHolders": {
-                    "15": 135.59833333333333
+                    "15": 134.9
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 140.35333333333335,
+                "value": 137.25538461538463,
                 "recordHolders": {
-                    "3": 140.35333333333335
+                    "3": 137.25538461538463
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 141.65666666666667,
+                "value": 140.71846153846155,
                 "recordHolders": {
-                    "9": 141.65666666666667
+                    "5": 140.71846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 143.16666666666669,
+                "value": 141.41384615384615,
                 "recordHolders": {
-                    "5": 143.16666666666669
+                    "9": 141.41384615384615
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 146.23666666666665,
+                "value": 147.37846153846155,
                 "recordHolders": {
-                    "11": 146.23666666666665
+                    "13": 147.37846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 149.04,
+                "value": 148.02153846153846,
                 "recordHolders": {
-                    "13": 149.04
+                    "4": 148.02153846153846
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 150.59333333333333,
+                "value": 148.43538461538458,
                 "recordHolders": {
-                    "4": 150.59333333333333
+                    "11": 148.43538461538458
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 150.61999999999998,
+                "value": 152.46153846153845,
                 "recordHolders": {
-                    "10": 150.61999999999998
+                    "10": 152.46153846153845
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 153.905,
+                "value": 152.60461538461539,
                 "recordHolders": {
-                    "17": 153.905
+                    "17": 152.60461538461539
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.9,
+                "value": 157.86461538461538,
                 "recordHolders": {
-                    "12": 155.9
+                    "12": 157.86461538461538
                 },
                 "season": 2026,
                 "intValue": false
@@ -12883,6 +12883,17 @@
                 "intValue": true
             },
             {
+                "value": 4.0,
+                "recordHolders": {
+                    "3": 4.0
+                },
+                "season": 2026,
+                "week": 10,
+                "endSeason": 2026,
+                "endWeek": 13,
+                "intValue": true
+            },
+            {
                 "value": 3.0,
                 "recordHolders": {
                     "11": 3.0
@@ -12935,17 +12946,6 @@
                 "week": 8,
                 "endSeason": 2026,
                 "endWeek": 10,
-                "intValue": true
-            },
-            {
-                "value": 3.0,
-                "recordHolders": {
-                    "9": 3.0
-                },
-                "season": 2026,
-                "week": 9,
-                "endSeason": 2026,
-                "endWeek": 11,
                 "intValue": true
             }
         ],
@@ -12995,6 +12995,17 @@
                 "intValue": true
             },
             {
+                "value": 4.0,
+                "recordHolders": {
+                    "3": 4.0
+                },
+                "season": 2026,
+                "week": 10,
+                "endSeason": 2026,
+                "endWeek": 13,
+                "intValue": true
+            },
+            {
                 "value": 3.0,
                 "recordHolders": {
                     "11": 3.0
@@ -13048,17 +13059,6 @@
                 "endSeason": 2026,
                 "endWeek": 10,
                 "intValue": true
-            },
-            {
-                "value": 3.0,
-                "recordHolders": {
-                    "9": 3.0
-                },
-                "season": 2026,
-                "week": 9,
-                "endSeason": 2026,
-                "endWeek": 11,
-                "intValue": true
             }
         ],
         "longestLosingStreak": [
@@ -13074,14 +13074,14 @@
                 "intValue": true
             },
             {
-                "value": 6.0,
+                "value": 7.0,
                 "recordHolders": {
-                    "14": 6.0
+                    "14": 7.0
                 },
                 "season": 2026,
                 "week": 7,
                 "endSeason": 2026,
-                "endWeek": 12,
+                "endWeek": 13,
                 "intValue": true
             },
             {
@@ -13151,20 +13151,20 @@
                 "intValue": true
             },
             {
-                "value": 2.0,
+                "value": 3.0,
                 "recordHolders": {
-                    "12": 2.0
+                    "17": 3.0
                 },
                 "season": 2026,
-                "week": 1,
+                "week": 11,
                 "endSeason": 2026,
-                "endWeek": 2,
+                "endWeek": 13,
                 "intValue": true
             },
             {
                 "value": 2.0,
                 "recordHolders": {
-                    "5": 2.0
+                    "12": 2.0
                 },
                 "season": 2026,
                 "week": 1,
@@ -13186,14 +13186,14 @@
                 "intValue": true
             },
             {
-                "value": 6.0,
+                "value": 7.0,
                 "recordHolders": {
-                    "14": 6.0
+                    "14": 7.0
                 },
                 "season": 2026,
                 "week": 7,
                 "endSeason": 2026,
-                "endWeek": 12,
+                "endWeek": 13,
                 "intValue": true
             },
             {
@@ -13263,20 +13263,20 @@
                 "intValue": true
             },
             {
-                "value": 2.0,
+                "value": 3.0,
                 "recordHolders": {
-                    "12": 2.0
+                    "17": 3.0
                 },
                 "season": 2026,
-                "week": 1,
+                "week": 11,
                 "endSeason": 2026,
-                "endWeek": 2,
+                "endWeek": 13,
                 "intValue": true
             },
             {
                 "value": 2.0,
                 "recordHolders": {
-                    "5": 2.0
+                    "12": 2.0
                 },
                 "season": 2026,
                 "week": 1,
@@ -13327,6 +13327,16 @@
                 "intValue": false
             },
             {
+                "value": 117.16,
+                "recordHolders": {
+                    "4": 111.34,
+                    "5": 117.16
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
+            {
                 "value": 121.78,
                 "recordHolders": {
                     "4": 121.78,
@@ -13334,6 +13344,16 @@
                 },
                 "season": 2026,
                 "week": 10,
+                "intValue": false
+            },
+            {
+                "value": 129.54,
+                "recordHolders": {
+                    "3": 129.54,
+                    "14": 100.08
+                },
+                "season": 2026,
+                "week": 13,
                 "intValue": false
             },
             {
@@ -13364,26 +13384,6 @@
                 },
                 "season": 2026,
                 "week": 3,
-                "intValue": false
-            },
-            {
-                "value": 135.76,
-                "recordHolders": {
-                    "5": 135.76,
-                    "4": 113.26
-                },
-                "season": 2026,
-                "week": 3,
-                "intValue": false
-            },
-            {
-                "value": 136.68,
-                "recordHolders": {
-                    "12": 55.1,
-                    "9": 136.68
-                },
-                "season": 2026,
-                "week": 6,
                 "intValue": false
             }
         ],
@@ -13426,6 +13426,16 @@
                 },
                 "season": 2026,
                 "week": 1,
+                "intValue": false
+            },
+            {
+                "value": 174.56,
+                "recordHolders": {
+                    "10": 174.82,
+                    "11": 174.56
+                },
+                "season": 2026,
+                "week": 13,
                 "intValue": false
             },
             {
@@ -13477,16 +13487,6 @@
                 "season": 2026,
                 "week": 8,
                 "intValue": false
-            },
-            {
-                "value": 163.86,
-                "recordHolders": {
-                    "14": 163.86,
-                    "17": 188.98
-                },
-                "season": 2026,
-                "week": 10,
-                "intValue": false
             }
         ],
         "mostBenchPoints": [],
@@ -13502,81 +13502,81 @@
         "lowestPointsPlayedPctInSeasonWithPlayoffs": [],
         "highestPointsPlus": [
             {
-                "value": 133.49462786005844,
+                "value": 131.01208635846626,
                 "recordHolders": {
-                    "1": 133.49462786005844
+                    "1": 131.01208635846626
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 110.50535643027433,
+                "value": 109.28980786811353,
                 "recordHolders": {
-                    "3": 110.50535643027433
+                    "3": 109.28980786811353
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 106.0492934845215,
+                "value": 106.01542625758462,
                 "recordHolders": {
-                    "15": 106.0492934845215
+                    "11": 106.01542625758462
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 105.38451036290017,
+                "value": 105.66956350550942,
                 "recordHolders": {
-                    "9": 105.38451036290017
+                    "15": 105.66956350550942
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 104.20788627510456,
+                "value": 104.37007300788319,
                 "recordHolders": {
-                    "11": 104.20788627510456
+                    "9": 104.37007300788319
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 102.2279151961417,
+                "value": 101.7738087263993,
                 "recordHolders": {
-                    "17": 102.2279151961417
+                    "17": 101.7738087263993
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.36891870091105,
+                "value": 98.22653574347882,
                 "recordHolders": {
-                    "14": 100.36891870091105
+                    "14": 98.22653574347882
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.83490352971545,
+                "value": 94.80995763288146,
                 "recordHolders": {
-                    "4": 92.83490352971545
+                    "10": 94.80995763288146
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.17138941513163,
+                "value": 93.46666579223259,
                 "recordHolders": {
-                    "10": 92.17138941513163
+                    "13": 93.46666579223259
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 90.3349562477173,
+                "value": 91.87877007313952,
                 "recordHolders": {
-                    "13": 90.3349562477173
+                    "4": 91.87877007313952
                 },
                 "season": 2026,
                 "intValue": false
@@ -13584,81 +13584,81 @@
         ],
         "highestPointsPlusWithPlayoffs": [
             {
-                "value": 133.49462786005844,
+                "value": 131.01208635846626,
                 "recordHolders": {
-                    "1": 133.49462786005844
+                    "1": 131.01208635846626
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 110.50535643027433,
+                "value": 109.28980786811353,
                 "recordHolders": {
-                    "3": 110.50535643027433
+                    "3": 109.28980786811353
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 106.0492934845215,
+                "value": 106.01542625758462,
                 "recordHolders": {
-                    "15": 106.0492934845215
+                    "11": 106.01542625758462
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 105.38451036290017,
+                "value": 105.66956350550942,
                 "recordHolders": {
-                    "9": 105.38451036290017
+                    "15": 105.66956350550942
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 104.20788627510456,
+                "value": 104.37007300788319,
                 "recordHolders": {
-                    "11": 104.20788627510456
+                    "9": 104.37007300788319
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 102.2279151961417,
+                "value": 101.7738087263993,
                 "recordHolders": {
-                    "17": 102.2279151961417
+                    "17": 101.7738087263993
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.36891870091105,
+                "value": 98.22653574347882,
                 "recordHolders": {
-                    "14": 100.36891870091105
+                    "14": 98.22653574347882
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.83490352971545,
+                "value": 94.80995763288146,
                 "recordHolders": {
-                    "4": 92.83490352971545
+                    "10": 94.80995763288146
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.17138941513163,
+                "value": 93.46666579223259,
                 "recordHolders": {
-                    "10": 92.17138941513163
+                    "13": 93.46666579223259
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 90.3349562477173,
+                "value": 91.87877007313952,
                 "recordHolders": {
-                    "13": 90.3349562477173
+                    "4": 91.87877007313952
                 },
                 "season": 2026,
                 "intValue": false
@@ -13666,81 +13666,81 @@
         ],
         "lowestPointsPlus": [
             {
-                "value": 78.74662984152036,
+                "value": 79.68324585026507,
                 "recordHolders": {
-                    "12": 78.74662984152036
+                    "12": 79.68324585026507
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 85.48158242815346,
+                "value": 85.37835926449789,
                 "recordHolders": {
-                    "5": 85.48158242815346
+                    "5": 85.37835926449789
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 90.3349562477173,
+                "value": 91.87877007313952,
                 "recordHolders": {
-                    "13": 90.3349562477173
+                    "4": 91.87877007313952
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.17138941513163,
+                "value": 93.46666579223259,
                 "recordHolders": {
-                    "10": 92.17138941513163
+                    "13": 93.46666579223259
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.83490352971545,
+                "value": 94.80995763288146,
                 "recordHolders": {
-                    "4": 92.83490352971545
+                    "10": 94.80995763288146
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.36891870091105,
+                "value": 98.22653574347882,
                 "recordHolders": {
-                    "14": 100.36891870091105
+                    "14": 98.22653574347882
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 102.2279151961417,
+                "value": 101.7738087263993,
                 "recordHolders": {
-                    "17": 102.2279151961417
+                    "17": 101.7738087263993
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 104.20788627510456,
+                "value": 104.37007300788319,
                 "recordHolders": {
-                    "11": 104.20788627510456
+                    "9": 104.37007300788319
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 105.38451036290017,
+                "value": 105.66956350550942,
                 "recordHolders": {
-                    "9": 105.38451036290017
+                    "15": 105.66956350550942
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 106.0492934845215,
+                "value": 106.01542625758462,
                 "recordHolders": {
-                    "15": 106.0492934845215
+                    "11": 106.01542625758462
                 },
                 "season": 2026,
                 "intValue": false
@@ -13748,81 +13748,81 @@
         ],
         "lowestPointsPlusWithPlayoffs": [
             {
-                "value": 78.74662984152036,
+                "value": 79.68324585026507,
                 "recordHolders": {
-                    "12": 78.74662984152036
+                    "12": 79.68324585026507
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 85.48158242815346,
+                "value": 85.37835926449789,
                 "recordHolders": {
-                    "5": 85.48158242815346
+                    "5": 85.37835926449789
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 90.3349562477173,
+                "value": 91.87877007313952,
                 "recordHolders": {
-                    "13": 90.3349562477173
+                    "4": 91.87877007313952
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.17138941513163,
+                "value": 93.46666579223259,
                 "recordHolders": {
-                    "10": 92.17138941513163
+                    "13": 93.46666579223259
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.83490352971545,
+                "value": 94.80995763288146,
                 "recordHolders": {
-                    "4": 92.83490352971545
+                    "10": 94.80995763288146
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.36891870091105,
+                "value": 98.22653574347882,
                 "recordHolders": {
-                    "14": 100.36891870091105
+                    "14": 98.22653574347882
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 102.2279151961417,
+                "value": 101.7738087263993,
                 "recordHolders": {
-                    "17": 102.2279151961417
+                    "17": 101.7738087263993
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 104.20788627510456,
+                "value": 104.37007300788319,
                 "recordHolders": {
-                    "11": 104.20788627510456
+                    "9": 104.37007300788319
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 105.38451036290017,
+                "value": 105.66956350550942,
                 "recordHolders": {
-                    "9": 105.38451036290017
+                    "15": 105.66956350550942
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 106.0492934845215,
+                "value": 106.01542625758462,
                 "recordHolders": {
-                    "15": 106.0492934845215
+                    "11": 106.01542625758462
                 },
                 "season": 2026,
                 "intValue": false
@@ -13830,81 +13830,81 @@
         ],
         "highestPointsAllowedPlus": [
             {
-                "value": 110.04106555658406,
+                "value": 108.85946215763273,
                 "recordHolders": {
-                    "14": 110.04106555658406
+                    "14": 108.85946215763273
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 109.61546916361043,
+                "value": 108.62662943597013,
                 "recordHolders": {
-                    "1": 109.61546916361043
+                    "1": 108.62662943597013
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 104.78302843665601,
+                "value": 106.94441549385185,
                 "recordHolders": {
-                    "12": 104.78302843665601
+                    "12": 106.94441549385185
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.31621521833986,
+                "value": 103.04724811754562,
                 "recordHolders": {
-                    "17": 103.31621521833986
+                    "17": 103.04724811754562
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.90870333150619,
+                "value": 102.94159308749231,
                 "recordHolders": {
-                    "10": 100.90870333150619
+                    "10": 102.94159308749231
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.88919927402358,
+                "value": 99.97607310702007,
                 "recordHolders": {
-                    "4": 100.88919927402358
+                    "11": 99.97607310702007
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 99.75418015430671,
+                "value": 99.67207742061865,
                 "recordHolders": {
-                    "13": 99.75418015430671
+                    "4": 99.67207742061865
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 97.71120807475423,
+                "value": 99.20000301246218,
                 "recordHolders": {
-                    "11": 97.71120807475423
+                    "13": 99.20000301246218
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.4818656200612,
+                "value": 94.83909575840119,
                 "recordHolders": {
-                    "5": 95.4818656200612
+                    "9": 94.83909575840119
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 94.38839072081477,
+                "value": 94.33274297452708,
                 "recordHolders": {
-                    "9": 94.38839072081477
+                    "5": 94.33274297452708
                 },
                 "season": 2026,
                 "intValue": false
@@ -13912,81 +13912,81 @@
         ],
         "highestPointsAllowedPlusWithPlayoffs": [
             {
-                "value": 110.04106555658406,
+                "value": 108.85946215763273,
                 "recordHolders": {
-                    "14": 110.04106555658406
+                    "14": 108.85946215763273
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 109.61546916361043,
+                "value": 108.62662943597013,
                 "recordHolders": {
-                    "1": 109.61546916361043
+                    "1": 108.62662943597013
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 104.78302843665601,
+                "value": 106.94441549385185,
                 "recordHolders": {
-                    "12": 104.78302843665601
+                    "12": 106.94441549385185
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.31621521833986,
+                "value": 103.04724811754562,
                 "recordHolders": {
-                    "17": 103.31621521833986
+                    "17": 103.04724811754562
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.90870333150619,
+                "value": 102.94159308749231,
                 "recordHolders": {
-                    "10": 100.90870333150619
+                    "10": 102.94159308749231
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.88919927402358,
+                "value": 99.97607310702007,
                 "recordHolders": {
-                    "4": 100.88919927402358
+                    "11": 99.97607310702007
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 99.75418015430671,
+                "value": 99.67207742061865,
                 "recordHolders": {
-                    "13": 99.75418015430671
+                    "4": 99.67207742061865
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 97.71120807475423,
+                "value": 99.20000301246218,
                 "recordHolders": {
-                    "11": 97.71120807475423
+                    "13": 99.20000301246218
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.4818656200612,
+                "value": 94.83909575840119,
                 "recordHolders": {
-                    "5": 95.4818656200612
+                    "9": 94.83909575840119
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 94.38839072081477,
+                "value": 94.33274297452708,
                 "recordHolders": {
-                    "9": 94.38839072081477
+                    "5": 94.33274297452708
                 },
                 "season": 2026,
                 "intValue": false
@@ -13994,81 +13994,81 @@
         ],
         "lowestPointsAllowedPlus": [
             {
-                "value": 90.02125427373858,
+                "value": 90.11271855862253,
                 "recordHolders": {
-                    "15": 90.02125427373858
+                    "15": 90.11271855862253
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 93.44618178149906,
+                "value": 91.81743844226513,
                 "recordHolders": {
-                    "3": 93.44618178149906
+                    "3": 91.81743844226513
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 94.38839072081477,
+                "value": 94.33274297452708,
                 "recordHolders": {
-                    "9": 94.38839072081477
+                    "5": 94.33274297452708
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.4818656200612,
+                "value": 94.83909575840119,
                 "recordHolders": {
-                    "5": 95.4818656200612
+                    "9": 94.83909575840119
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 97.71120807475423,
+                "value": 99.20000301246218,
                 "recordHolders": {
-                    "11": 97.71120807475423
+                    "13": 99.20000301246218
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 99.75418015430671,
+                "value": 99.67207742061865,
                 "recordHolders": {
-                    "13": 99.75418015430671
+                    "4": 99.67207742061865
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.88919927402358,
+                "value": 99.97607310702007,
                 "recordHolders": {
-                    "4": 100.88919927402358
+                    "11": 99.97607310702007
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.90870333150619,
+                "value": 102.94159308749231,
                 "recordHolders": {
-                    "10": 100.90870333150619
+                    "10": 102.94159308749231
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.31621521833986,
+                "value": 103.04724811754562,
                 "recordHolders": {
-                    "17": 103.31621521833986
+                    "17": 103.04724811754562
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 104.78302843665601,
+                "value": 106.94441549385185,
                 "recordHolders": {
-                    "12": 104.78302843665601
+                    "12": 106.94441549385185
                 },
                 "season": 2026,
                 "intValue": false
@@ -14076,81 +14076,81 @@
         ],
         "lowestPointsAllowedPlusWithPlayoffs": [
             {
-                "value": 90.02125427373858,
+                "value": 90.11271855862253,
                 "recordHolders": {
-                    "15": 90.02125427373858
+                    "15": 90.11271855862253
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 93.44618178149906,
+                "value": 91.81743844226513,
                 "recordHolders": {
-                    "3": 93.44618178149906
+                    "3": 91.81743844226513
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 94.38839072081477,
+                "value": 94.33274297452708,
                 "recordHolders": {
-                    "9": 94.38839072081477
+                    "5": 94.33274297452708
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.4818656200612,
+                "value": 94.83909575840119,
                 "recordHolders": {
-                    "5": 95.4818656200612
+                    "9": 94.83909575840119
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 97.71120807475423,
+                "value": 99.20000301246218,
                 "recordHolders": {
-                    "11": 97.71120807475423
+                    "13": 99.20000301246218
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 99.75418015430671,
+                "value": 99.67207742061865,
                 "recordHolders": {
-                    "13": 99.75418015430671
+                    "4": 99.67207742061865
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.88919927402358,
+                "value": 99.97607310702007,
                 "recordHolders": {
-                    "4": 100.88919927402358
+                    "11": 99.97607310702007
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.90870333150619,
+                "value": 102.94159308749231,
                 "recordHolders": {
-                    "10": 100.90870333150619
+                    "10": 102.94159308749231
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.31621521833986,
+                "value": 103.04724811754562,
                 "recordHolders": {
-                    "17": 103.31621521833986
+                    "17": 103.04724811754562
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 104.78302843665601,
+                "value": 106.94441549385185,
                 "recordHolders": {
-                    "12": 104.78302843665601
+                    "12": 106.94441549385185
                 },
                 "season": 2026,
                 "intValue": false
@@ -14253,81 +14253,81 @@
         "mostPointsGameInPlayoffs": [],
         "mostPointsSeason": [
             {
-                "value": 2506.42,
+                "value": 2673.26,
                 "recordHolders": {
-                    "1": 2506.42
+                    "1": 2673.26
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2210.5,
+                "value": 2364.72,
                 "recordHolders": {
-                    "3": 2210.5
+                    "3": 2364.72
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2098.88,
+                "value": 2244.78,
                 "recordHolders": {
-                    "9": 2098.88
+                    "9": 2244.78
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2079.48,
+                "value": 2223.18,
                 "recordHolders": {
-                    "15": 2079.48
+                    "15": 2223.18
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2065.9800000000005,
+                "value": 2220.0600000000004,
                 "recordHolders": {
-                    "17": 2065.9800000000005
+                    "17": 2220.0600000000004
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2013.22,
+                "value": 2187.78,
                 "recordHolders": {
-                    "11": 2013.22
+                    "11": 2187.78
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1950.5399999999997,
+                "value": 2130.4599999999996,
                 "recordHolders": {
-                    "10": 1950.5399999999997
+                    "10": 2130.4599999999996
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1941.52,
+                "value": 2113.84,
                 "recordHolders": {
-                    "14": 1941.52
+                    "13": 2113.84
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1927.7000000000003,
+                "value": 2056.5,
                 "recordHolders": {
-                    "13": 1927.7000000000003
+                    "14": 2056.5
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1864.4,
+                "value": 1989.3400000000001,
                 "recordHolders": {
-                    "4": 1864.4
+                    "4": 1989.3400000000001
                 },
                 "season": 2026,
                 "intValue": false
@@ -14335,81 +14335,81 @@
         ],
         "mostPointsSeasonWithPlayoffs": [
             {
-                "value": 2506.42,
+                "value": 2673.26,
                 "recordHolders": {
-                    "1": 2506.42
+                    "1": 2673.26
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2210.5,
+                "value": 2364.72,
                 "recordHolders": {
-                    "3": 2210.5
+                    "3": 2364.72
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2098.88,
+                "value": 2244.78,
                 "recordHolders": {
-                    "9": 2098.88
+                    "9": 2244.78
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2079.48,
+                "value": 2223.18,
                 "recordHolders": {
-                    "15": 2079.48
+                    "15": 2223.18
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2065.9800000000005,
+                "value": 2220.0600000000004,
                 "recordHolders": {
-                    "17": 2065.9800000000005
+                    "17": 2220.0600000000004
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2013.22,
+                "value": 2187.78,
                 "recordHolders": {
-                    "11": 2013.22
+                    "11": 2187.78
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1950.5399999999997,
+                "value": 2130.4599999999996,
                 "recordHolders": {
-                    "10": 1950.5399999999997
+                    "10": 2130.4599999999996
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1941.52,
+                "value": 2113.84,
                 "recordHolders": {
-                    "14": 1941.52
+                    "13": 2113.84
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1927.7000000000003,
+                "value": 2056.5,
                 "recordHolders": {
-                    "13": 1927.7000000000003
+                    "14": 2056.5
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1864.4,
+                "value": 1989.3400000000001,
                 "recordHolders": {
-                    "4": 1864.4
+                    "4": 1989.3400000000001
                 },
                 "season": 2026,
                 "intValue": false
@@ -14417,81 +14417,81 @@
         ],
         "mostPointsPerWeek": [
             {
-                "value": 208.86833333333334,
+                "value": 205.63538461538462,
                 "recordHolders": {
-                    "1": 208.86833333333334
+                    "1": 205.63538461538462
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 184.20833333333334,
+                "value": 181.90153846153845,
                 "recordHolders": {
-                    "3": 184.20833333333334
+                    "3": 181.90153846153845
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 174.90666666666667,
+                "value": 172.67538461538464,
                 "recordHolders": {
-                    "9": 174.90666666666667
+                    "9": 172.67538461538464
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 173.29,
+                "value": 171.01384615384615,
                 "recordHolders": {
-                    "15": 173.29
+                    "15": 171.01384615384615
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 172.16500000000005,
+                "value": 170.7738461538462,
                 "recordHolders": {
-                    "17": 172.16500000000005
+                    "17": 170.7738461538462
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 167.76833333333335,
+                "value": 168.29076923076926,
                 "recordHolders": {
-                    "11": 167.76833333333335
+                    "11": 168.29076923076926
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 162.545,
+                "value": 163.88153846153844,
                 "recordHolders": {
-                    "10": 162.545
+                    "10": 163.88153846153844
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 161.79333333333332,
+                "value": 162.60307692307694,
                 "recordHolders": {
-                    "14": 161.79333333333332
+                    "13": 162.60307692307694
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 160.64166666666668,
+                "value": 158.19230769230768,
                 "recordHolders": {
-                    "13": 160.64166666666668
+                    "14": 158.19230769230768
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.36666666666667,
+                "value": 153.02615384615385,
                 "recordHolders": {
-                    "4": 155.36666666666667
+                    "4": 153.02615384615385
                 },
                 "season": 2026,
                 "intValue": false
@@ -14499,81 +14499,81 @@
         ],
         "mostPointsPerWeekWithPlayoffs": [
             {
-                "value": 208.86833333333334,
+                "value": 205.63538461538462,
                 "recordHolders": {
-                    "1": 208.86833333333334
+                    "1": 205.63538461538462
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 184.20833333333334,
+                "value": 181.90153846153845,
                 "recordHolders": {
-                    "3": 184.20833333333334
+                    "3": 181.90153846153845
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 174.90666666666667,
+                "value": 172.67538461538464,
                 "recordHolders": {
-                    "9": 174.90666666666667
+                    "9": 172.67538461538464
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 173.29,
+                "value": 171.01384615384615,
                 "recordHolders": {
-                    "15": 173.29
+                    "15": 171.01384615384615
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 172.16500000000005,
+                "value": 170.7738461538462,
                 "recordHolders": {
-                    "17": 172.16500000000005
+                    "17": 170.7738461538462
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 167.76833333333335,
+                "value": 168.29076923076926,
                 "recordHolders": {
-                    "11": 167.76833333333335
+                    "11": 168.29076923076926
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 162.545,
+                "value": 163.88153846153844,
                 "recordHolders": {
-                    "10": 162.545
+                    "10": 163.88153846153844
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 161.79333333333332,
+                "value": 162.60307692307694,
                 "recordHolders": {
-                    "14": 161.79333333333332
+                    "13": 162.60307692307694
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 160.64166666666668,
+                "value": 158.19230769230768,
                 "recordHolders": {
-                    "13": 160.64166666666668
+                    "14": 158.19230769230768
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.36666666666667,
+                "value": 153.02615384615385,
                 "recordHolders": {
-                    "4": 155.36666666666667
+                    "4": 153.02615384615385
                 },
                 "season": 2026,
                 "intValue": false
@@ -14684,6 +14684,15 @@
         "mostPointsInPlayoffMatchup": [],
         "fewestPointsGame": [
             {
+                "value": 114.98000000000002,
+                "recordHolders": {
+                    "14": 114.98000000000002
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
+            {
                 "value": 115.30000000000001,
                 "recordHolders": {
                     "13": 115.30000000000001
@@ -14763,15 +14772,6 @@
                 "season": 2026,
                 "week": 2,
                 "intValue": false
-            },
-            {
-                "value": 129.44,
-                "recordHolders": {
-                    "5": 129.44
-                },
-                "season": 2026,
-                "week": 8,
-                "intValue": false
             }
         ],
         "fewestPointsGameInPlayoffs": [],
@@ -14779,81 +14779,81 @@
         "fewestPointsSeasonWithPlayoffs": [],
         "fewestPointsPerWeek": [
             {
-                "value": 137.66166666666666,
+                "value": 138.3923076923077,
                 "recordHolders": {
-                    "5": 137.66166666666666
+                    "5": 138.3923076923077
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 147.0066666666667,
+                "value": 145.65538461538466,
                 "recordHolders": {
-                    "12": 147.0066666666667
+                    "12": 145.65538461538466
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.36666666666667,
+                "value": 153.02615384615385,
                 "recordHolders": {
-                    "4": 155.36666666666667
+                    "4": 153.02615384615385
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 160.64166666666668,
+                "value": 158.19230769230768,
                 "recordHolders": {
-                    "13": 160.64166666666668
+                    "14": 158.19230769230768
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 161.79333333333332,
+                "value": 162.60307692307694,
                 "recordHolders": {
-                    "14": 161.79333333333332
+                    "13": 162.60307692307694
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 162.545,
+                "value": 163.88153846153844,
                 "recordHolders": {
-                    "10": 162.545
+                    "10": 163.88153846153844
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 167.76833333333335,
+                "value": 168.29076923076926,
                 "recordHolders": {
-                    "11": 167.76833333333335
+                    "11": 168.29076923076926
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 172.16500000000005,
+                "value": 170.7738461538462,
                 "recordHolders": {
-                    "17": 172.16500000000005
+                    "17": 170.7738461538462
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 173.29,
+                "value": 171.01384615384615,
                 "recordHolders": {
-                    "15": 173.29
+                    "15": 171.01384615384615
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 174.90666666666667,
+                "value": 172.67538461538464,
                 "recordHolders": {
-                    "9": 174.90666666666667
+                    "9": 172.67538461538464
                 },
                 "season": 2026,
                 "intValue": false
@@ -14861,81 +14861,81 @@
         ],
         "fewestPointsPerWeekWithPlayoffs": [
             {
-                "value": 137.66166666666666,
+                "value": 138.3923076923077,
                 "recordHolders": {
-                    "5": 137.66166666666666
+                    "5": 138.3923076923077
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 147.0066666666667,
+                "value": 145.65538461538466,
                 "recordHolders": {
-                    "12": 147.0066666666667
+                    "12": 145.65538461538466
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 155.36666666666667,
+                "value": 153.02615384615385,
                 "recordHolders": {
-                    "4": 155.36666666666667
+                    "4": 153.02615384615385
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 160.64166666666668,
+                "value": 158.19230769230768,
                 "recordHolders": {
-                    "13": 160.64166666666668
+                    "14": 158.19230769230768
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 161.79333333333332,
+                "value": 162.60307692307694,
                 "recordHolders": {
-                    "14": 161.79333333333332
+                    "13": 162.60307692307694
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 162.545,
+                "value": 163.88153846153844,
                 "recordHolders": {
-                    "10": 162.545
+                    "10": 163.88153846153844
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 167.76833333333335,
+                "value": 168.29076923076926,
                 "recordHolders": {
-                    "11": 167.76833333333335
+                    "11": 168.29076923076926
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 172.16500000000005,
+                "value": 170.7738461538462,
                 "recordHolders": {
-                    "17": 172.16500000000005
+                    "17": 170.7738461538462
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 173.29,
+                "value": 171.01384615384615,
                 "recordHolders": {
-                    "15": 173.29
+                    "15": 171.01384615384615
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 174.90666666666667,
+                "value": 172.67538461538464,
                 "recordHolders": {
-                    "9": 174.90666666666667
+                    "9": 172.67538461538464
                 },
                 "season": 2026,
                 "intValue": false
@@ -14960,6 +14960,16 @@
                 },
                 "season": 2026,
                 "week": 9,
+                "intValue": false
+            },
+            {
+                "value": 269.20000000000005,
+                "recordHolders": {
+                    "3": 154.22,
+                    "14": 114.98000000000002
+                },
+                "season": 2026,
+                "week": 13,
                 "intValue": false
             },
             {
@@ -14993,6 +15003,16 @@
                 "intValue": false
             },
             {
+                "value": 289.6,
+                "recordHolders": {
+                    "15": 143.70000000000002,
+                    "9": 145.9
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
+            {
                 "value": 291.32,
                 "recordHolders": {
                     "3": 139.24,
@@ -15021,26 +15041,6 @@
                 "season": 2026,
                 "week": 1,
                 "intValue": false
-            },
-            {
-                "value": 296.7,
-                "recordHolders": {
-                    "3": 175.96,
-                    "13": 120.74
-                },
-                "season": 2026,
-                "week": 5,
-                "intValue": false
-            },
-            {
-                "value": 296.76,
-                "recordHolders": {
-                    "5": 131.4,
-                    "9": 165.36
-                },
-                "season": 2026,
-                "week": 1,
-                "intValue": false
             }
         ],
         "smallestMarginOfVictory": [
@@ -15052,6 +15052,16 @@
                 },
                 "season": 2026,
                 "week": 4,
+                "intValue": false
+            },
+            {
+                "value": 2.1999999999999886,
+                "recordHolders": {
+                    "9": 145.9,
+                    "15": 143.70000000000002
+                },
+                "season": 2026,
+                "week": 13,
                 "intValue": false
             },
             {
@@ -15095,6 +15105,16 @@
                 "intValue": false
             },
             {
+                "value": 5.359999999999957,
+                "recordHolders": {
+                    "10": 179.92,
+                    "11": 174.56000000000003
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
+            {
                 "value": 6.540000000000049,
                 "recordHolders": {
                     "9": 156.08000000000004,
@@ -15122,26 +15142,6 @@
                 },
                 "season": 2026,
                 "week": 12,
-                "intValue": false
-            },
-            {
-                "value": 7.699999999999989,
-                "recordHolders": {
-                    "17": 165.24,
-                    "11": 157.54000000000002
-                },
-                "season": 2026,
-                "week": 11,
-                "intValue": false
-            },
-            {
-                "value": 8.059999999999974,
-                "recordHolders": {
-                    "13": 158.22,
-                    "4": 150.16000000000003
-                },
-                "season": 2026,
-                "week": 11,
                 "intValue": false
             }
         ],
@@ -15251,81 +15251,81 @@
         "mostPointsAllowedWithPlayoffs": [],
         "mostPointsAllowedPerWeek": [
             {
-                "value": 183.86333333333334,
+                "value": 181.58307692307693,
                 "recordHolders": {
-                    "14": 183.86333333333334
+                    "14": 181.58307692307693
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 175.82000000000002,
+                "value": 174.26461538461538,
                 "recordHolders": {
-                    "1": 175.82000000000002
+                    "12": 174.26461538461538
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 173.275,
+                "value": 174.14769230769232,
                 "recordHolders": {
-                    "12": 173.275
+                    "1": 174.14769230769232
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 170.93500000000003,
+                "value": 169.51384615384617,
                 "recordHolders": {
-                    "4": 170.93500000000003
+                    "10": 169.51384615384617
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.44,
+                "value": 169.21846153846155,
                 "recordHolders": {
-                    "13": 169.44
+                    "17": 169.21846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.41666666666669,
+                "value": 169.10615384615386,
                 "recordHolders": {
-                    "17": 169.41666666666669
+                    "4": 169.10615384615386
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.09333333333333,
+                "value": 166.3630769230769,
                 "recordHolders": {
-                    "10": 169.09333333333333
+                    "13": 166.3630769230769
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 167.575,
+                "value": 164.2953846153846,
                 "recordHolders": {
-                    "5": 167.575
+                    "5": 164.2953846153846
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 160.5283333333333,
+                "value": 162.01999999999998,
                 "recordHolders": {
-                    "11": 160.5283333333333
+                    "11": 162.01999999999998
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 156.55666666666667,
+                "value": 155.7369230769231,
                 "recordHolders": {
-                    "15": 156.55666666666667
+                    "15": 155.7369230769231
                 },
                 "season": 2026,
                 "intValue": false
@@ -15333,81 +15333,81 @@
         ],
         "mostPointsAllowedPerWeekWithPlayoffs": [
             {
-                "value": 183.86333333333334,
+                "value": 181.58307692307693,
                 "recordHolders": {
-                    "14": 183.86333333333334
+                    "14": 181.58307692307693
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 175.82000000000002,
+                "value": 174.26461538461538,
                 "recordHolders": {
-                    "1": 175.82000000000002
+                    "12": 174.26461538461538
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 173.275,
+                "value": 174.14769230769232,
                 "recordHolders": {
-                    "12": 173.275
+                    "1": 174.14769230769232
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 170.93500000000003,
+                "value": 169.51384615384617,
                 "recordHolders": {
-                    "4": 170.93500000000003
+                    "10": 169.51384615384617
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.44,
+                "value": 169.21846153846155,
                 "recordHolders": {
-                    "13": 169.44
+                    "17": 169.21846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.41666666666669,
+                "value": 169.10615384615386,
                 "recordHolders": {
-                    "17": 169.41666666666669
+                    "4": 169.10615384615386
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.09333333333333,
+                "value": 166.3630769230769,
                 "recordHolders": {
-                    "10": 169.09333333333333
+                    "13": 166.3630769230769
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 167.575,
+                "value": 164.2953846153846,
                 "recordHolders": {
-                    "5": 167.575
+                    "5": 164.2953846153846
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 160.5283333333333,
+                "value": 162.01999999999998,
                 "recordHolders": {
-                    "11": 160.5283333333333
+                    "11": 162.01999999999998
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 156.55666666666667,
+                "value": 155.7369230769231,
                 "recordHolders": {
-                    "15": 156.55666666666667
+                    "15": 155.7369230769231
                 },
                 "season": 2026,
                 "intValue": false
@@ -15415,81 +15415,81 @@
         ],
         "fewestPointsAllowed": [
             {
-                "value": 1840.7600000000002,
+                "value": 1955.7400000000002,
                 "recordHolders": {
-                    "3": 1840.7600000000002
+                    "3": 1955.7400000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1875.86,
+                "value": 2019.56,
                 "recordHolders": {
-                    "9": 1875.86
+                    "9": 2019.56
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1878.68,
+                "value": 2024.5800000000002,
                 "recordHolders": {
-                    "15": 1878.68
+                    "15": 2024.5800000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1926.3399999999997,
+                "value": 2106.2599999999998,
                 "recordHolders": {
-                    "11": 1926.3399999999997
+                    "11": 2106.2599999999998
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2010.8999999999999,
+                "value": 2135.8399999999997,
                 "recordHolders": {
-                    "5": 2010.8999999999999
+                    "5": 2135.8399999999997
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2029.1200000000001,
+                "value": 2162.72,
                 "recordHolders": {
-                    "10": 2029.1200000000001
+                    "13": 2162.72
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2033.0000000000002,
+                "value": 2198.38,
                 "recordHolders": {
-                    "17": 2033.0000000000002
+                    "4": 2198.38
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2033.28,
+                "value": 2199.84,
                 "recordHolders": {
-                    "13": 2033.28
+                    "17": 2199.84
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2051.2200000000003,
+                "value": 2203.6800000000003,
                 "recordHolders": {
-                    "4": 2051.2200000000003
+                    "10": 2203.6800000000003
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2079.3,
+                "value": 2263.92,
                 "recordHolders": {
-                    "12": 2079.3
+                    "1": 2263.92
                 },
                 "season": 2026,
                 "intValue": false
@@ -15497,81 +15497,81 @@
         ],
         "fewestPointsAllowedWithPlayoffs": [
             {
-                "value": 1840.7600000000002,
+                "value": 1955.7400000000002,
                 "recordHolders": {
-                    "3": 1840.7600000000002
+                    "3": 1955.7400000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1875.86,
+                "value": 2019.56,
                 "recordHolders": {
-                    "9": 1875.86
+                    "9": 2019.56
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1878.68,
+                "value": 2024.5800000000002,
                 "recordHolders": {
-                    "15": 1878.68
+                    "15": 2024.5800000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 1926.3399999999997,
+                "value": 2106.2599999999998,
                 "recordHolders": {
-                    "11": 1926.3399999999997
+                    "11": 2106.2599999999998
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2010.8999999999999,
+                "value": 2135.8399999999997,
                 "recordHolders": {
-                    "5": 2010.8999999999999
+                    "5": 2135.8399999999997
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2029.1200000000001,
+                "value": 2162.72,
                 "recordHolders": {
-                    "10": 2029.1200000000001
+                    "13": 2162.72
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2033.0000000000002,
+                "value": 2198.38,
                 "recordHolders": {
-                    "17": 2033.0000000000002
+                    "4": 2198.38
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2033.28,
+                "value": 2199.84,
                 "recordHolders": {
-                    "13": 2033.28
+                    "17": 2199.84
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2051.2200000000003,
+                "value": 2203.6800000000003,
                 "recordHolders": {
-                    "4": 2051.2200000000003
+                    "10": 2203.6800000000003
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 2079.3,
+                "value": 2263.92,
                 "recordHolders": {
-                    "12": 2079.3
+                    "1": 2263.92
                 },
                 "season": 2026,
                 "intValue": false
@@ -15579,81 +15579,81 @@
         ],
         "fewestPointsAllowedPerWeek": [
             {
-                "value": 153.39666666666668,
+                "value": 150.44153846153847,
                 "recordHolders": {
-                    "3": 153.39666666666668
+                    "3": 150.44153846153847
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 156.32166666666666,
+                "value": 155.35076923076923,
                 "recordHolders": {
-                    "9": 156.32166666666666
+                    "9": 155.35076923076923
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 156.55666666666667,
+                "value": 155.7369230769231,
                 "recordHolders": {
-                    "15": 156.55666666666667
+                    "15": 155.7369230769231
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 160.5283333333333,
+                "value": 162.01999999999998,
                 "recordHolders": {
-                    "11": 160.5283333333333
+                    "11": 162.01999999999998
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 167.575,
+                "value": 164.2953846153846,
                 "recordHolders": {
-                    "5": 167.575
+                    "5": 164.2953846153846
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.09333333333333,
+                "value": 166.3630769230769,
                 "recordHolders": {
-                    "10": 169.09333333333333
+                    "13": 166.3630769230769
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.41666666666669,
+                "value": 169.10615384615386,
                 "recordHolders": {
-                    "17": 169.41666666666669
+                    "4": 169.10615384615386
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.44,
+                "value": 169.21846153846155,
                 "recordHolders": {
-                    "13": 169.44
+                    "17": 169.21846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 170.93500000000003,
+                "value": 169.51384615384617,
                 "recordHolders": {
-                    "4": 170.93500000000003
+                    "10": 169.51384615384617
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 173.275,
+                "value": 174.14769230769232,
                 "recordHolders": {
-                    "12": 173.275
+                    "1": 174.14769230769232
                 },
                 "season": 2026,
                 "intValue": false
@@ -15661,81 +15661,81 @@
         ],
         "fewestPointsAllowedPerWeekWithPlayoffs": [
             {
-                "value": 153.39666666666668,
+                "value": 150.44153846153847,
                 "recordHolders": {
-                    "3": 153.39666666666668
+                    "3": 150.44153846153847
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 156.32166666666666,
+                "value": 155.35076923076923,
                 "recordHolders": {
-                    "9": 156.32166666666666
+                    "9": 155.35076923076923
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 156.55666666666667,
+                "value": 155.7369230769231,
                 "recordHolders": {
-                    "15": 156.55666666666667
+                    "15": 155.7369230769231
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 160.5283333333333,
+                "value": 162.01999999999998,
                 "recordHolders": {
-                    "11": 160.5283333333333
+                    "11": 162.01999999999998
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 167.575,
+                "value": 164.2953846153846,
                 "recordHolders": {
-                    "5": 167.575
+                    "5": 164.2953846153846
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.09333333333333,
+                "value": 166.3630769230769,
                 "recordHolders": {
-                    "10": 169.09333333333333
+                    "13": 166.3630769230769
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.41666666666669,
+                "value": 169.10615384615386,
                 "recordHolders": {
-                    "17": 169.41666666666669
+                    "4": 169.10615384615386
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 169.44,
+                "value": 169.21846153846155,
                 "recordHolders": {
-                    "13": 169.44
+                    "17": 169.21846153846155
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 170.93500000000003,
+                "value": 169.51384615384617,
                 "recordHolders": {
-                    "4": 170.93500000000003
+                    "10": 169.51384615384617
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 173.275,
+                "value": 174.14769230769232,
                 "recordHolders": {
-                    "12": 173.275
+                    "1": 174.14769230769232
                 },
                 "season": 2026,
                 "intValue": false
@@ -15798,6 +15798,17 @@
                 "intValue": true
             },
             {
+                "value": 4.0,
+                "recordHolders": {
+                    "3": 4.0
+                },
+                "season": 2026,
+                "week": 10,
+                "endSeason": 2026,
+                "endWeek": 13,
+                "intValue": true
+            },
+            {
                 "value": 3.0,
                 "recordHolders": {
                     "11": 3.0
@@ -15839,17 +15850,6 @@
                 "week": 9,
                 "endSeason": 2026,
                 "endWeek": 11,
-                "intValue": true
-            },
-            {
-                "value": 3.0,
-                "recordHolders": {
-                    "3": 3.0
-                },
-                "season": 2026,
-                "week": 10,
-                "endSeason": 2026,
-                "endWeek": 12,
                 "intValue": true
             }
         ],
@@ -15910,6 +15910,17 @@
                 "intValue": true
             },
             {
+                "value": 4.0,
+                "recordHolders": {
+                    "3": 4.0
+                },
+                "season": 2026,
+                "week": 10,
+                "endSeason": 2026,
+                "endWeek": 13,
+                "intValue": true
+            },
+            {
                 "value": 3.0,
                 "recordHolders": {
                     "11": 3.0
@@ -15952,17 +15963,6 @@
                 "endSeason": 2026,
                 "endWeek": 11,
                 "intValue": true
-            },
-            {
-                "value": 3.0,
-                "recordHolders": {
-                    "3": 3.0
-                },
-                "season": 2026,
-                "week": 10,
-                "endSeason": 2026,
-                "endWeek": 12,
-                "intValue": true
             }
         ],
         "longestLosingStreak": [
@@ -15978,14 +15978,14 @@
                 "intValue": true
             },
             {
-                "value": 6.0,
+                "value": 7.0,
                 "recordHolders": {
-                    "14": 6.0
+                    "14": 7.0
                 },
                 "season": 2026,
                 "week": 7,
                 "endSeason": 2026,
-                "endWeek": 12,
+                "endWeek": 13,
                 "intValue": true
             },
             {
@@ -16008,6 +16008,17 @@
                 "week": 8,
                 "endSeason": 2026,
                 "endWeek": 11,
+                "intValue": true
+            },
+            {
+                "value": 4.0,
+                "recordHolders": {
+                    "11": 4.0
+                },
+                "season": 2026,
+                "week": 10,
+                "endSeason": 2026,
+                "endWeek": 13,
                 "intValue": true
             },
             {
@@ -16063,17 +16074,6 @@
                 "week": 6,
                 "endSeason": 2026,
                 "endWeek": 8,
-                "intValue": true
-            },
-            {
-                "value": 3.0,
-                "recordHolders": {
-                    "3": 3.0
-                },
-                "season": 2026,
-                "week": 7,
-                "endSeason": 2026,
-                "endWeek": 9,
                 "intValue": true
             }
         ],
@@ -16090,14 +16090,14 @@
                 "intValue": true
             },
             {
-                "value": 6.0,
+                "value": 7.0,
                 "recordHolders": {
-                    "14": 6.0
+                    "14": 7.0
                 },
                 "season": 2026,
                 "week": 7,
                 "endSeason": 2026,
-                "endWeek": 12,
+                "endWeek": 13,
                 "intValue": true
             },
             {
@@ -16120,6 +16120,17 @@
                 "week": 8,
                 "endSeason": 2026,
                 "endWeek": 11,
+                "intValue": true
+            },
+            {
+                "value": 4.0,
+                "recordHolders": {
+                    "11": 4.0
+                },
+                "season": 2026,
+                "week": 10,
+                "endSeason": 2026,
+                "endWeek": 13,
                 "intValue": true
             },
             {
@@ -16175,17 +16186,6 @@
                 "week": 6,
                 "endSeason": 2026,
                 "endWeek": 8,
-                "intValue": true
-            },
-            {
-                "value": 3.0,
-                "recordHolders": {
-                    "3": 3.0
-                },
-                "season": 2026,
-                "week": 7,
-                "endSeason": 2026,
-                "endWeek": 9,
                 "intValue": true
             }
         ],
@@ -16261,6 +16261,16 @@
                 "intValue": false
             },
             {
+                "value": 145.9,
+                "recordHolders": {
+                    "15": 143.70000000000002,
+                    "9": 145.9
+                },
+                "season": 2026,
+                "week": 13,
+                "intValue": false
+            },
+            {
                 "value": 146.18,
                 "recordHolders": {
                     "12": 74.50000000000001,
@@ -16278,16 +16288,6 @@
                 },
                 "season": 2026,
                 "week": 3,
-                "intValue": false
-            },
-            {
-                "value": 150.68,
-                "recordHolders": {
-                    "12": 147.44,
-                    "17": 150.68
-                },
-                "season": 2026,
-                "week": 9,
                 "intValue": false
             }
         ],
@@ -16383,13 +16383,13 @@
                 "intValue": false
             },
             {
-                "value": 173.93999999999997,
+                "value": 174.56000000000003,
                 "recordHolders": {
-                    "17": 193.64000000000001,
-                    "4": 173.93999999999997
+                    "10": 179.92,
+                    "11": 174.56000000000003
                 },
                 "season": 2026,
-                "week": 1,
+                "week": 13,
                 "intValue": false
             }
         ],
@@ -16489,81 +16489,81 @@
         ],
         "mostPointsMissedInSeason": [
             {
-                "value": 327.0800000000001,
+                "value": 329.0800000000001,
                 "recordHolders": {
-                    "12": 327.0800000000001
+                    "12": 329.0800000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 295.28000000000003,
+                "value": 299.98,
                 "recordHolders": {
-                    "13": 295.28000000000003
+                    "13": 299.98
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 287.5000000000001,
+                "value": 292.60000000000014,
                 "recordHolders": {
-                    "10": 287.5000000000001
+                    "10": 292.60000000000014
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 246.86000000000007,
+                "value": 271.5400000000001,
                 "recordHolders": {
-                    "3": 246.86000000000007
+                    "3": 271.5400000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 236.92000000000007,
+                "value": 258.6400000000001,
                 "recordHolders": {
-                    "17": 236.92000000000007
+                    "17": 258.6400000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 218.28000000000003,
+                "value": 237.66000000000003,
                 "recordHolders": {
-                    "9": 218.28000000000003
+                    "9": 237.66000000000003
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 190.32000000000002,
+                "value": 208.31999999999996,
                 "recordHolders": {
-                    "4": 190.32000000000002
+                    "1": 208.31999999999996
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 188.05999999999997,
+                "value": 203.92000000000002,
                 "recordHolders": {
-                    "15": 188.05999999999997
+                    "4": 203.92000000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 178.48,
+                "value": 193.26,
                 "recordHolders": {
-                    "1": 178.48
+                    "15": 193.26
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 151.8000000000001,
+                "value": 157.8400000000002,
                 "recordHolders": {
-                    "11": 151.8000000000001
+                    "14": 157.8400000000002
                 },
                 "season": 2026,
                 "intValue": false
@@ -16571,81 +16571,81 @@
         ],
         "mostPointsMissedInSeasonWithPlayoffs": [
             {
-                "value": 327.0800000000001,
+                "value": 329.0800000000001,
                 "recordHolders": {
-                    "12": 327.0800000000001
+                    "12": 329.0800000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 295.28000000000003,
+                "value": 299.98,
                 "recordHolders": {
-                    "13": 295.28000000000003
+                    "13": 299.98
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 287.5000000000001,
+                "value": 292.60000000000014,
                 "recordHolders": {
-                    "10": 287.5000000000001
+                    "10": 292.60000000000014
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 246.86000000000007,
+                "value": 271.5400000000001,
                 "recordHolders": {
-                    "3": 246.86000000000007
+                    "3": 271.5400000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 236.92000000000007,
+                "value": 258.6400000000001,
                 "recordHolders": {
-                    "17": 236.92000000000007
+                    "17": 258.6400000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 218.28000000000003,
+                "value": 237.66000000000003,
                 "recordHolders": {
-                    "9": 218.28000000000003
+                    "9": 237.66000000000003
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 190.32000000000002,
+                "value": 208.31999999999996,
                 "recordHolders": {
-                    "4": 190.32000000000002
+                    "1": 208.31999999999996
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 188.05999999999997,
+                "value": 203.92000000000002,
                 "recordHolders": {
-                    "15": 188.05999999999997
+                    "4": 203.92000000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 178.48,
+                "value": 193.26,
                 "recordHolders": {
-                    "1": 178.48
+                    "15": 193.26
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 151.8000000000001,
+                "value": 157.8400000000002,
                 "recordHolders": {
-                    "11": 151.8000000000001
+                    "14": 157.8400000000002
                 },
                 "season": 2026,
                 "intValue": false
@@ -16653,81 +16653,81 @@
         ],
         "highestPointsPlayedPctInSeason": [
             {
-                "value": 93.89202997687568,
+                "value": 93.06145956174751,
                 "recordHolders": {
-                    "5": 93.89202997687568
+                    "11": 93.06145956174751
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.87908650585297,
+                "value": 92.72413984770164,
                 "recordHolders": {
-                    "1": 92.87908650585297
+                    "5": 92.72413984770164
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.637727141621,
+                "value": 92.32482372963773,
                 "recordHolders": {
-                    "14": 92.637727141621
+                    "14": 92.32482372963773
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.45984045459514,
+                "value": 92.20726753102953,
                 "recordHolders": {
-                    "11": 92.45984045459514
+                    "1": 92.20726753102953
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 90.95639294438995,
+                "value": 91.3070466628883,
                 "recordHolders": {
-                    "15": 90.95639294438995
+                    "15": 91.3070466628883
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 89.79189015232784,
+                "value": 89.74936411071009,
                 "recordHolders": {
-                    "4": 89.79189015232784
+                    "4": 89.74936411071009
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 89.60016770849214,
+                "value": 89.41277096196508,
                 "recordHolders": {
-                    "9": 89.60016770849214
+                    "9": 89.41277096196508
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 88.83239086179597,
+                "value": 88.51703372915186,
                 "recordHolders": {
-                    "3": 88.83239086179597
+                    "3": 88.51703372915186
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 88.53231880269894,
+                "value": 88.34986441807878,
                 "recordHolders": {
-                    "17": 88.53231880269894
+                    "17": 88.34986441807878
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 85.26049196632728,
+                "value": 86.26587685288625,
                 "recordHolders": {
-                    "10": 85.26049196632728
+                    "10": 86.26587685288625
                 },
                 "season": 2026,
                 "intValue": false
@@ -16736,81 +16736,81 @@
         "highestPointsPlayedPctInSeasonWithPlayoffs": [],
         "fewestPointsMissedInSeason": [
             {
-                "value": 100.90000000000005,
+                "value": 130.90000000000003,
                 "recordHolders": {
-                    "5": 100.90000000000005
+                    "5": 130.90000000000003
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 142.94000000000017,
+                "value": 151.80000000000013,
                 "recordHolders": {
-                    "14": 142.94000000000017
+                    "11": 151.80000000000013
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 151.8000000000001,
+                "value": 157.8400000000002,
                 "recordHolders": {
-                    "11": 151.8000000000001
+                    "14": 157.8400000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 178.48,
+                "value": 193.26,
                 "recordHolders": {
-                    "1": 178.48
+                    "15": 193.26
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 188.05999999999997,
+                "value": 203.92000000000002,
                 "recordHolders": {
-                    "15": 188.05999999999997
+                    "4": 203.92000000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 190.32000000000002,
+                "value": 208.31999999999996,
                 "recordHolders": {
-                    "4": 190.32000000000002
+                    "1": 208.31999999999996
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 218.28000000000003,
+                "value": 237.66000000000003,
                 "recordHolders": {
-                    "9": 218.28000000000003
+                    "9": 237.66000000000003
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 236.92000000000007,
+                "value": 258.6400000000001,
                 "recordHolders": {
-                    "17": 236.92000000000007
+                    "17": 258.6400000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 246.86000000000007,
+                "value": 271.5400000000001,
                 "recordHolders": {
-                    "3": 246.86000000000007
+                    "3": 271.5400000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 287.5000000000001,
+                "value": 292.60000000000014,
                 "recordHolders": {
-                    "10": 287.5000000000001
+                    "10": 292.60000000000014
                 },
                 "season": 2026,
                 "intValue": false
@@ -16818,81 +16818,81 @@
         ],
         "fewestPointsMissedInSeasonWithPlayoffs": [
             {
-                "value": 100.90000000000005,
+                "value": 130.90000000000003,
                 "recordHolders": {
-                    "5": 100.90000000000005
+                    "5": 130.90000000000003
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 142.94000000000017,
+                "value": 151.80000000000013,
                 "recordHolders": {
-                    "14": 142.94000000000017
+                    "11": 151.80000000000013
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 151.8000000000001,
+                "value": 157.8400000000002,
                 "recordHolders": {
-                    "11": 151.8000000000001
+                    "14": 157.8400000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 178.48,
+                "value": 193.26,
                 "recordHolders": {
-                    "1": 178.48
+                    "15": 193.26
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 188.05999999999997,
+                "value": 203.92000000000002,
                 "recordHolders": {
-                    "15": 188.05999999999997
+                    "4": 203.92000000000002
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 190.32000000000002,
+                "value": 208.31999999999996,
                 "recordHolders": {
-                    "4": 190.32000000000002
+                    "1": 208.31999999999996
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 218.28000000000003,
+                "value": 237.66000000000003,
                 "recordHolders": {
-                    "9": 218.28000000000003
+                    "9": 237.66000000000003
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 236.92000000000007,
+                "value": 258.6400000000001,
                 "recordHolders": {
-                    "17": 236.92000000000007
+                    "17": 258.6400000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 246.86000000000007,
+                "value": 271.5400000000001,
                 "recordHolders": {
-                    "3": 246.86000000000007
+                    "3": 271.5400000000001
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 287.5000000000001,
+                "value": 292.60000000000014,
                 "recordHolders": {
-                    "10": 287.5000000000001
+                    "10": 292.60000000000014
                 },
                 "season": 2026,
                 "intValue": false
@@ -16900,81 +16900,81 @@
         ],
         "lowestPointsPlayedPctInSeason": [
             {
-                "value": 81.4588907532538,
+                "value": 82.6207275339051,
                 "recordHolders": {
-                    "12": 81.4588907532538
+                    "12": 82.6207275339051
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 84.68226383773406,
+                "value": 85.80876509101918,
                 "recordHolders": {
-                    "13": 84.68226383773406
+                    "13": 85.80876509101918
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 85.26049196632728,
+                "value": 86.26587685288625,
                 "recordHolders": {
-                    "10": 85.26049196632728
+                    "10": 86.26587685288625
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 88.53231880269894,
+                "value": 88.34986441807878,
                 "recordHolders": {
-                    "17": 88.53231880269894
+                    "17": 88.34986441807878
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 88.83239086179597,
+                "value": 88.51703372915186,
                 "recordHolders": {
-                    "3": 88.83239086179597
+                    "3": 88.51703372915186
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 89.60016770849214,
+                "value": 89.41277096196508,
                 "recordHolders": {
-                    "9": 89.60016770849214
+                    "9": 89.41277096196508
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 89.79189015232784,
+                "value": 89.74936411071009,
                 "recordHolders": {
-                    "4": 89.79189015232784
+                    "4": 89.74936411071009
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 90.95639294438995,
+                "value": 91.3070466628883,
                 "recordHolders": {
-                    "15": 90.95639294438995
+                    "15": 91.3070466628883
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.45984045459514,
+                "value": 92.20726753102953,
                 "recordHolders": {
-                    "11": 92.45984045459514
+                    "1": 92.20726753102953
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.637727141621,
+                "value": 92.32482372963773,
                 "recordHolders": {
-                    "14": 92.637727141621
+                    "14": 92.32482372963773
                 },
                 "season": 2026,
                 "intValue": false
@@ -16983,81 +16983,81 @@
         "lowestPointsPlayedPctInSeasonWithPlayoffs": [],
         "highestPointsPlus": [
             {
-                "value": 127.82971628653983,
+                "value": 126.62233758538845,
                 "recordHolders": {
-                    "1": 127.82971628653983
+                    "1": 126.62233758538845
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 111.21168158301073,
+                "value": 110.5393462979064,
                 "recordHolders": {
-                    "3": 111.21168158301073
+                    "3": 110.5393462979064
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 105.05966113603249,
+                "value": 104.40060274584218,
                 "recordHolders": {
-                    "9": 105.05966113603249
+                    "9": 104.40060274584218
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.99678475011345,
+                "value": 103.30168594572126,
                 "recordHolders": {
-                    "15": 103.99678475011345
+                    "15": 103.30168594572126
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.25825992290314,
+                "value": 103.14311924745572,
                 "recordHolders": {
-                    "17": 103.25825992290314
+                    "17": 103.14311924745572
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.38066418148586,
+                "value": 101.50501333684258,
                 "recordHolders": {
-                    "11": 100.38066418148586
+                    "11": 101.50501333684258
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 96.97985727793917,
+                "value": 98.60717459505311,
                 "recordHolders": {
-                    "10": 96.97985727793917
+                    "10": 98.60717459505311
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 96.49204767150073,
+                "value": 97.76955518086675,
                 "recordHolders": {
-                    "14": 96.49204767150073
+                    "13": 97.76955518086675
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.74542059045575,
+                "value": 94.8886830726794,
                 "recordHolders": {
-                    "13": 95.74542059045575
+                    "14": 94.8886830726794
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.33750527909174,
+                "value": 91.53200709409715,
                 "recordHolders": {
-                    "4": 92.33750527909174
+                    "4": 91.53200709409715
                 },
                 "season": 2026,
                 "intValue": false
@@ -17065,81 +17065,81 @@
         ],
         "highestPointsPlusWithPlayoffs": [
             {
-                "value": 127.82971628653983,
+                "value": 126.62233758538845,
                 "recordHolders": {
-                    "1": 127.82971628653983
+                    "1": 126.62233758538845
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 111.21168158301073,
+                "value": 110.5393462979064,
                 "recordHolders": {
-                    "3": 111.21168158301073
+                    "3": 110.5393462979064
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 105.05966113603249,
+                "value": 104.40060274584218,
                 "recordHolders": {
-                    "9": 105.05966113603249
+                    "9": 104.40060274584218
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.99678475011345,
+                "value": 103.30168594572126,
                 "recordHolders": {
-                    "15": 103.99678475011345
+                    "15": 103.30168594572126
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.25825992290314,
+                "value": 103.14311924745572,
                 "recordHolders": {
-                    "17": 103.25825992290314
+                    "17": 103.14311924745572
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.38066418148586,
+                "value": 101.50501333684258,
                 "recordHolders": {
-                    "11": 100.38066418148586
+                    "11": 101.50501333684258
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 96.97985727793917,
+                "value": 98.60717459505311,
                 "recordHolders": {
-                    "10": 96.97985727793917
+                    "10": 98.60717459505311
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 96.49204767150073,
+                "value": 97.76955518086675,
                 "recordHolders": {
-                    "14": 96.49204767150073
+                    "13": 97.76955518086675
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.74542059045575,
+                "value": 94.8886830726794,
                 "recordHolders": {
-                    "13": 95.74542059045575
+                    "14": 94.8886830726794
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.33750527909174,
+                "value": 91.53200709409715,
                 "recordHolders": {
-                    "4": 92.33750527909174
+                    "4": 91.53200709409715
                 },
                 "season": 2026,
                 "intValue": false
@@ -17148,81 +17148,81 @@
         "lowestPointsPlus": [],
         "lowestPointsPlusWithPlayoffs": [
             {
-                "value": 81.03985600319676,
+                "value": 82.12532119594445,
                 "recordHolders": {
-                    "5": 81.03985600319676
+                    "5": 82.12532119594445
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 86.97613419283586,
+                "value": 86.77541409372654,
                 "recordHolders": {
-                    "12": 86.97613419283586
+                    "12": 86.77541409372654
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.33750527909174,
+                "value": 91.53200709409715,
                 "recordHolders": {
-                    "4": 92.33750527909174
+                    "4": 91.53200709409715
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.74542059045575,
+                "value": 94.8886830726794,
                 "recordHolders": {
-                    "13": 95.74542059045575
+                    "14": 94.8886830726794
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 96.49204767150073,
+                "value": 97.76955518086675,
                 "recordHolders": {
-                    "14": 96.49204767150073
+                    "13": 97.76955518086675
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 96.97985727793917,
+                "value": 98.60717459505311,
                 "recordHolders": {
-                    "10": 96.97985727793917
+                    "10": 98.60717459505311
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.38066418148586,
+                "value": 101.50501333684258,
                 "recordHolders": {
-                    "11": 100.38066418148586
+                    "11": 101.50501333684258
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.25825992290314,
+                "value": 103.14311924745572,
                 "recordHolders": {
-                    "17": 103.25825992290314
+                    "17": 103.14311924745572
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.99678475011345,
+                "value": 103.30168594572126,
                 "recordHolders": {
-                    "15": 103.99678475011345
+                    "15": 103.30168594572126
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 105.05966113603249,
+                "value": 104.40060274584218,
                 "recordHolders": {
-                    "9": 105.05966113603249
+                    "9": 104.40060274584218
                 },
                 "season": 2026,
                 "intValue": false
@@ -17230,81 +17230,81 @@
         ],
         "highestPointsAllowedPlus": [
             {
-                "value": 110.98238088923236,
+                "value": 110.32641115977424,
                 "recordHolders": {
-                    "14": 110.98238088923236
+                    "14": 110.32641115977424
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 105.66096148295321,
+                "value": 105.45357600788792,
                 "recordHolders": {
-                    "1": 105.66096148295321
+                    "12": 105.45357600788792
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.9869317892501,
+                "value": 105.37604379032031,
                 "recordHolders": {
-                    "12": 103.9869317892501
+                    "1": 105.37604379032031
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 102.45184221901755,
+                "value": 102.31132923589637,
                 "recordHolders": {
-                    "4": 102.45184221901755
+                    "10": 102.31132923589637
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.47313825177915,
+                "value": 102.11649723379203,
                 "recordHolders": {
-                    "13": 101.47313825177915
+                    "17": 102.11649723379203
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.4578756772403,
+                "value": 102.04243704996505,
                 "recordHolders": {
-                    "17": 101.4578756772403
+                    "4": 102.04243704996505
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.24641991078467,
+                "value": 100.23637155754948,
                 "recordHolders": {
-                    "10": 101.24641991078467
+                    "13": 100.23637155754948
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.25444439207097,
+                "value": 98.87856839234531,
                 "recordHolders": {
-                    "5": 100.25444439207097
+                    "5": 98.87856839234531
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.67199679253324,
+                "value": 97.38792481635356,
                 "recordHolders": {
-                    "11": 95.67199679253324
+                    "11": 97.38792481635356
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 93.10460723067871,
+                "value": 93.2909572569659,
                 "recordHolders": {
-                    "15": 93.10460723067871
+                    "15": 93.2909572569659
                 },
                 "season": 2026,
                 "intValue": false
@@ -17312,81 +17312,81 @@
         ],
         "highestPointsAllowedPlusWithPlayoffs": [
             {
-                "value": 110.98238088923236,
+                "value": 110.32641115977424,
                 "recordHolders": {
-                    "14": 110.98238088923236
+                    "14": 110.32641115977424
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 105.66096148295321,
+                "value": 105.45357600788792,
                 "recordHolders": {
-                    "1": 105.66096148295321
+                    "12": 105.45357600788792
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.9869317892501,
+                "value": 105.37604379032031,
                 "recordHolders": {
-                    "12": 103.9869317892501
+                    "1": 105.37604379032031
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 102.45184221901755,
+                "value": 102.31132923589637,
                 "recordHolders": {
-                    "4": 102.45184221901755
+                    "10": 102.31132923589637
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.47313825177915,
+                "value": 102.11649723379203,
                 "recordHolders": {
-                    "13": 101.47313825177915
+                    "17": 102.11649723379203
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.4578756772403,
+                "value": 102.04243704996505,
                 "recordHolders": {
-                    "17": 101.4578756772403
+                    "4": 102.04243704996505
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.24641991078467,
+                "value": 100.23637155754948,
                 "recordHolders": {
-                    "10": 101.24641991078467
+                    "13": 100.23637155754948
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.25444439207097,
+                "value": 98.87856839234531,
                 "recordHolders": {
-                    "5": 100.25444439207097
+                    "5": 98.87856839234531
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.67199679253324,
+                "value": 97.38792481635356,
                 "recordHolders": {
-                    "11": 95.67199679253324
+                    "11": 97.38792481635356
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 93.10460723067871,
+                "value": 93.2909572569659,
                 "recordHolders": {
-                    "15": 93.10460723067871
+                    "15": 93.2909572569659
                 },
                 "season": 2026,
                 "intValue": false
@@ -17394,81 +17394,81 @@
         ],
         "lowestPointsAllowedPlus": [
             {
-                "value": 91.06976283962777,
+                "value": 89.85973735213527,
                 "recordHolders": {
-                    "3": 91.06976283962777
+                    "3": 89.85973735213527
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.95304250680216,
+                "value": 93.04007458229641,
                 "recordHolders": {
-                    "9": 92.95304250680216
+                    "9": 93.04007458229641
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 93.10460723067871,
+                "value": 93.2909572569659,
                 "recordHolders": {
-                    "15": 93.10460723067871
+                    "15": 93.2909572569659
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.67199679253324,
+                "value": 97.38792481635356,
                 "recordHolders": {
-                    "11": 95.67199679253324
+                    "11": 97.38792481635356
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.25444439207097,
+                "value": 98.87856839234531,
                 "recordHolders": {
-                    "5": 100.25444439207097
+                    "5": 98.87856839234531
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.24641991078467,
+                "value": 100.23637155754948,
                 "recordHolders": {
-                    "10": 101.24641991078467
+                    "13": 100.23637155754948
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.4578756772403,
+                "value": 102.04243704996505,
                 "recordHolders": {
-                    "17": 101.4578756772403
+                    "4": 102.04243704996505
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.47313825177915,
+                "value": 102.11649723379203,
                 "recordHolders": {
-                    "13": 101.47313825177915
+                    "17": 102.11649723379203
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 102.45184221901755,
+                "value": 102.31132923589637,
                 "recordHolders": {
-                    "4": 102.45184221901755
+                    "10": 102.31132923589637
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.9869317892501,
+                "value": 105.37604379032031,
                 "recordHolders": {
-                    "12": 103.9869317892501
+                    "1": 105.37604379032031
                 },
                 "season": 2026,
                 "intValue": false
@@ -17476,81 +17476,81 @@
         ],
         "lowestPointsAllowedPlusWithPlayoffs": [
             {
-                "value": 91.06976283962777,
+                "value": 89.85973735213527,
                 "recordHolders": {
-                    "3": 91.06976283962777
+                    "3": 89.85973735213527
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 92.95304250680216,
+                "value": 93.04007458229641,
                 "recordHolders": {
-                    "9": 92.95304250680216
+                    "9": 93.04007458229641
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 93.10460723067871,
+                "value": 93.2909572569659,
                 "recordHolders": {
-                    "15": 93.10460723067871
+                    "15": 93.2909572569659
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 95.67199679253324,
+                "value": 97.38792481635356,
                 "recordHolders": {
-                    "11": 95.67199679253324
+                    "11": 97.38792481635356
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 100.25444439207097,
+                "value": 98.87856839234531,
                 "recordHolders": {
-                    "5": 100.25444439207097
+                    "5": 98.87856839234531
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.24641991078467,
+                "value": 100.23637155754948,
                 "recordHolders": {
-                    "10": 101.24641991078467
+                    "13": 100.23637155754948
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.4578756772403,
+                "value": 102.04243704996505,
                 "recordHolders": {
-                    "17": 101.4578756772403
+                    "4": 102.04243704996505
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 101.47313825177915,
+                "value": 102.11649723379203,
                 "recordHolders": {
-                    "13": 101.47313825177915
+                    "17": 102.11649723379203
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 102.45184221901755,
+                "value": 102.31132923589637,
                 "recordHolders": {
-                    "4": 102.45184221901755
+                    "10": 102.31132923589637
                 },
                 "season": 2026,
                 "intValue": false
             },
             {
-                "value": 103.9869317892501,
+                "value": 105.37604379032031,
                 "recordHolders": {
-                    "12": 103.9869317892501
+                    "1": 105.37604379032031
                 },
                 "season": 2026,
                 "intValue": false
